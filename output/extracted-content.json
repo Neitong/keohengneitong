@@ -1,0 +1,134 @@
+{
+  "timestamp": "2026-04-04T16:48:41.369Z",
+  "content": [
+    {
+      "slug": "/",
+      "title": "Homepage - Hero welcome section",
+      "content": "I'm Neitong 👋 Backend by profession, full-stack by passion. I build and self-host the lot.. . For any escalations, please find my contact (https://www.instagram.com/iruzen.me)  to me instead.",
+      "metadata": {
+        "contentType": "page",
+        "enrichment": [
+          "This is my portfolio homepage with introduction and welcome message",
+          "I'm a backend developer with full-stack experience",
+          "You can chat with Ted Support for questions and answers",
+          "For escalations, contact Ted Lead on Instagram (this is a joke reference to my cat)",
+          "This site showcases my projects, career, and education"
+        ]
+      }
+    },
+    {
+      "slug": "/privacy",
+      "title": "Portfolio site privacy policy",
+      "content": "_Last Updated: Dec 2025_ TL;DR This site doesn’t track you. If you use the chatbot, messages are stored in my database so I can see what people are asking and improve the site. Hey 👋 Thanks for stopping by. This is my personal portfolio and blog where I share my work, projects, and thoughts. I care about privacy, so here’s a simple, no-nonsense explanation of how things work. What I collect (and why) This site is mostly static. There are no accounts, no ads, and no tracking cookies watching what you do. There are only a couple of cases where information might be stored: Chatbot messages If you use the chatbot, the messages are stored in my own database. I use them purely to understand what people are asking about, spot gaps in the site, and improve the chatbot and content over time. I’m the only one looking at this data. It’s not shared or sold. Please don’t put anything sensitive or offensive into the chat. Contacting me If you email me or use the contact form, I’ll only use your email to reply and continue the conversation. How I use the info Any information that’s collected is used to: - Keep the site running properly - Improve the site and content - Respond to messages and feedback That’s it. I don’t sell, trade, or rent personal data. If you accidentally share something you’d rather not have stored, just let me know and I’ll remove it. Questions? If you have questions, concerns, or just want to say hi, email me at hello@tedawf.com or use the contact form. Happy to chat.",
+      "metadata": {
+        "contentType": "page",
+        "enrichment": [
+          "This page contains the privacy policy for my portfolio website",
+          "I explain how user data is handled and protected on this site",
+          "The privacy policy covers data protection and user rights",
+          "This document outlines the terms and conditions for using my website",
+          "I describe my approach to data privacy and security"
+        ]
+      }
+    },
+    {
+      "slug": "/blog",
+      "title": "Blog Information",
+      "content": "Blog posts are handled separately by the backend RAG system. Posts cover technical topics, project updates, and personal insights. Chatbot can direct visitors to specific blog post URLs. All blog content is available for embedding via TACOS backend system.",
+      "metadata": {
+        "contentType": "page",
+        "enrichment": [
+          "This is my blog page with technical articles and project updates",
+          "I write blog posts about technical topics and personal insights",
+          "My blog content is integrated with the TACOS backend system",
+          "You can find my technical writing and tutorials here",
+          "The blog showcases my project updates and development experiences"
+        ]
+      }
+    },
+    {
+      "slug": "projects:komplex",
+      "title": "Project: KOMPLEX",
+      "content": "Project name: KOMPLEX. A web and mobile application educational platform for khmer students with curriculum aligned interactive lessons, utilities, tutor AI and community features.. Technologies: Next.js, React Native/Expo, TailwindCSS, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker. Links: Website: https://komplex.app | Source: https://github.com/KOMPLEX-KH/KOMPLEX.git",
+      "metadata": {
+        "contentType": "project",
+        "enrichment": [
+          "I built KOMPLEX using Next.js, React Native/Expo, TailwindCSS, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker",
+          "This project uses technologies like Next.js, React Native/Expo, TailwindCSS, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker",
+          "KOMPLEX is a personal project",
+          "I developed KOMPLEX as a complex project",
+          "The KOMPLEX project focuses on web development",
+          "My technical skills include Next.js, React Native/Expo, TailwindCSS, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker from building KOMPLEX",
+          "I created KOMPLEX which demonstrates my Next.js, React Native/Expo, TailwindCSS, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker expertise"
+        ]
+      }
+    },
+    {
+      "slug": "career:komplex-frontend-developer",
+      "title": "Career: KOMPLEX - Frontend Developer",
+      "content": "Company: KOMPLEX - Frontend Developer. Period: Aug 2025 (Current). STEM Learning platform for the Khmer national curriculum, transforming passive memorization to active understanding. Created user-friendly interfaces and improved learning experience through thoughtful design decisions. Authored lesson content and designed intuitive UI/UX to create engaging and user-friendly learning experiences for students. Participated in designing the mobile home screen interface using React Native, focusing on intuitive layout and seamless user experience.",
+      "metadata": {
+        "contentType": "career",
+        "enrichment": [
+          "I worked at KOMPLEX as a Frontend Developer",
+          "My role at KOMPLEX was Frontend Developer",
+          "I was employed at KOMPLEX from Aug 2025 to present",
+          "During my time at KOMPLEX, I worked as a Frontend Developer",
+          "My employment history includes working at KOMPLEX",
+          "I gained experience at KOMPLEX in the technology industry",
+          "This was a professional position"
+        ]
+      }
+    },
+    {
+      "slug": "education:cambodia-academy-of-digital-technology-cadt-bs-in-computer-science-specialized-software-engineering",
+      "title": "Education: Cambodia Academy of Digital Technology (CADT) - BS in Computer Science, Specialized Software Engineering",
+      "content": "School: Cambodia Academy of Digital Technology (CADT). Degree: BS in Computer Science, Specialized Software Engineering. Period: Feb 2024. Currently a third-year Computer Science student, working towards graduation. Completed first year with a strong foundation in programming, linear algebra, and statistics. In second year, worked on several academic projects including a hotel website clone, a site visit frontend clone, and the Melodia application for backend development. Gained practical experience in web design, frontend, and backend development through coursework and projects. Currently focusing on mobile application development in third year. Projects: Final Year Project: https://games.digipen.edu/games/rapid-ride-fight | 2nd Year Project: https://games.digipen.edu/games/glowing-under",
+      "metadata": {
+        "contentType": "education",
+        "enrichment": [
+          "I studied at Cambodia Academy of Digital Technology (CADT) and earned a BS in Computer Science, Specialized Software Engineering",
+          "My education includes BS in Computer Science, Specialized Software Engineering from Cambodia Academy of Digital Technology (CADT)",
+          "I attended Cambodia Academy of Digital Technology (CADT)",
+          "I completed my bachelor's degree at Cambodia Academy of Digital Technology (CADT)",
+          "My field of study was computer science",
+          "I graduated from Cambodia Academy of Digital Technology (CADT) with a degree in BS in Computer Science, Specialized Software Engineering",
+          "My academic background includes BS in Computer Science, Specialized Software Engineering from Cambodia Academy of Digital Technology (CADT)"
+        ]
+      }
+    },
+    {
+      "slug": "socials:links",
+      "title": "Social Media Links",
+      "content": "LinkedIn: https://www.linkedin.com/in/hengneitong-keo-69170830b/ - Connect professionally and view my resume | GitHub: https://github.com/Neitong - Explore my code repositories and projects | Email: mailto:keohengneitong@gmail.com - Preferred communication, send me a direct email",
+      "metadata": {
+        "contentType": "social",
+        "enrichment": [
+          "You can connect with me professionally on LinkedIn",
+          "My GitHub contains all my code repositories and projects",
+          "You can email me directly for communication",
+          "These are my social media profiles and contact links",
+          "I'm available on LinkedIn for professional networking",
+          "My GitHub showcases my programming projects and skills",
+          "Email is my preferred method for direct communication"
+        ]
+      }
+    },
+    {
+      "slug": "navigation:routes",
+      "title": "Site Navigation",
+      "content": "Available Routes: '/' - home: Portfolio overview, recent projects, and blog highlights | '/projects' - projects: Portfolio projects showcase | '/blog' - blog: Blog posts and project updates | '/contact' - contact: Contact form | '/privacy' - privacy: Privacy policy | '/resume.pdf' - resume: Ted's resume CV in pdf format | External Links: 'https://www.instagram.com/gomugomu.cat' - instagram: Ted Lead for escalations (joke reference to cat's account)",
+      "metadata": {
+        "contentType": "navigation",
+        "enrichment": [
+          "This website has navigation to different sections like projects, blog, and contact",
+          "You can navigate to my projects page to see my work",
+          "The blog section contains my technical articles and updates",
+          "There's a contact page for getting in touch with me",
+          "The site structure includes homepage, projects, blog, and contact sections",
+          "You can find my resume and privacy policy through the navigation"
+        ]
+      }
+    }
+  ]
+}

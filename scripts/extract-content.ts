@@ -237,8 +237,13 @@ function extractEducationData(): ContentChunk[] {
   const data = JSON.parse(fs.readFileSync(filePath, "utf-8"));
 
   const chunks: ContentChunk[] = [];
+  const educationEntries = Array.isArray(data.education)
+    ? data.education
+    : Array.isArray(data.experiences)
+      ? data.experiences
+      : [];
 
-  data.education.forEach((edu: any) => {
+  educationEntries.forEach((edu: any) => {
     const positions =
       Array.isArray(edu.positions) && edu.positions.length > 0
         ? edu.positions
