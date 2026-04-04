@@ -6,9 +6,9 @@ A clean, minimal portfolio website built with Next.js, Tailwind CSS, and Shadcn 
 
 ## Live Demo
 
-🌐 Check it out here: **[tedawf.com](https://tedawf.com)**
+<!-- 🌐 Check it out here: **[tedawf.com](https://tedawf.com)** -->
 
-![Portfolio Screenshot](public/img/tedawf-com-2.png)
+<!-- ![Portfolio Screenshot](public/img/tedawf-com-2.png) -->
 
 ## Features
 
@@ -47,7 +47,6 @@ A clean, minimal portfolio website built with Next.js, Tailwind CSS, and Shadcn 
 ## Getting Started
 
 ```bash
-git clone https://github.com/tedawf/tedawf.com my-portfolio
 cd my-portfolio
 git checkout tags/v1.0.0
 npm install
