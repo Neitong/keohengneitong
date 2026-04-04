@@ -1,0 +1,19 @@
+{
+  "socials": [
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/in/hengneitong-keo-69170830b/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "GitHub",
+      "href": "https://github.com/Neitong",
+      "icon": "github"
+    },
+    {
+      "name": "Email",
+      "href": "mailto:keohengneitong@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}

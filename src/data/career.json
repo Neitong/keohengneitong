@@ -1,0 +1,21 @@
+{
+  "career": [
+    {
+      "name": "KOMPLEX",
+      "href": "https://www.komplex.app",
+      "logo": "/logo/image-removebg-preview.png",
+      "positions": [
+        {
+          "title": "Frontend Developer",
+          "start": "Aug 2025",
+          "description": [
+            "STEM Learning platform for the Khmer national curriculum, transforming passive memorization to active understanding.",
+            "Created user-friendly interfaces and improved learning experience through thoughtful design decisions.",
+            "Authored lesson content and designed intuitive UI/UX to create engaging and user-friendly learning experiences for students.",
+            "Participated in designing the mobile home screen interface using React Native, focusing on intuitive layout and seamless user experience."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "name": "KOMPLEX",
+      "description": "A web and mobile application educational platform for khmer students with curriculum aligned interactive lessons, utilities, tutor AI and community features.",
+      "image": "/new-img/komplex.png",
+      "tags": [
+        "Next.js",
+        "React Native/Expo",
+        "TailwindCSS",
+        "Node.js",
+        "Express",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ],
+      "links": [
+        {
+          "name": "Website",
+          "href": "https://komplex.app",
+          "icon": "globe"
+        },
+        {
+          "name": "Source",
+          "href": "https://github.com/KOMPLEX-KH/KOMPLEX.git",
+          "icon": "github"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "introduction": {
+    "greeting": "I'm Neitong 👋",
+    "description": "Backend by profession, full-stack by passion. I build and self-host the lot.",
+    "chatPrompt": "",
+    "escalation": {
+      "text": "For any escalations, please find my",
+      "linkText": "contact",
+      "suffix": " to me instead."
+    }
+  },
+  "escalationLink": {
+    "href": "https://www.instagram.com/iruzen.me",
+    "title": "meow"
+  }
+}

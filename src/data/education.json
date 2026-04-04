@@ -1,0 +1,34 @@
+{
+  "experiences": [
+    {
+      "name": "Cambodia Academy of Digital Technology (CADT)",
+      "href": "https://www.cadt.edu.kh",
+      "logo": "/img/cadt.png",
+      "positions": [
+        {
+          "title": "BS in Computer Science, Specialized Software Engineering",
+          "start": "Feb 2024",
+          "description": [
+            "Currently a third-year Computer Science student, working towards graduation.",
+            "Completed first year with a strong foundation in programming, linear algebra, and statistics.",
+            "In second year, worked on several academic projects including a hotel website clone, a site visit frontend clone, and the Melodia application for backend development.",
+            "Gained practical experience in web design, frontend, and backend development through coursework and projects.",
+            "Currently focusing on mobile application development in third year."
+          ],
+          "links": [
+            {
+              "name": "Final Year Project",
+              "href": "https://games.digipen.edu/games/rapid-ride-fight",
+              "icon": "globe"
+            },
+            {
+              "name": "2nd Year Project",
+              "href": "https://games.digipen.edu/games/glowing-under",
+              "icon": "globe"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
