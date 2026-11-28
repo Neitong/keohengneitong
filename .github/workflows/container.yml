@@ -28,7 +28,7 @@ jobs:
       - name: Smoke-test routes and static assets
         run: |
           docker run --detach --name portfolio --publish 127.0.0.1:3000:3000 portfolio:test
-          curl --fail --silent --show-error --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/ --output homepage.html
+          curl --fail --silent --show-error --max-time 5 --retry 15 --retry-all-errors --retry-delay 1 http://127.0.0.1:3000/ --output homepage.html
           for path in /projects /blog /vercel.svg; do
             curl --fail --silent --show-error "http://127.0.0.1:3000$path" --output /dev/null
           done
@@ -38,7 +38,9 @@ jobs:
 
       - name: Show container logs on failure
         if: failure()
-        run: docker logs portfolio || true
+        run: |
+          docker inspect --format '{{json .State}}' portfolio || true
+          docker logs portfolio || true
 
       - name: Publish image to GitHub Container Registry
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
