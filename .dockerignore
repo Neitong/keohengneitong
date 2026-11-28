@@ -1,0 +1,15 @@
+**
+!package.json
+!package-lock.json
+!next.config.mjs
+!next-env.d.ts
+!tsconfig.json
+!postcss.config.mjs
+!tailwind.config.ts
+!.eslintrc.json
+!public
+!public/**
+!src
+!src/**
+**/.env*
+**/.npmrc

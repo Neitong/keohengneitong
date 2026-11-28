@@ -90,6 +90,26 @@ I prefer [Vercel](https://vercel.com/) for Next.js projects:
 3. Add environment variables
 4. Deploy 🎉
 
+### Docker
+
+Build and run the production image locally:
+
+```bash
+docker build -t portfolio .
+docker run --rm -p 3000:3000 portfolio
+```
+
+Open [http://localhost:3000](http://localhost:3000). For email and backend features, pass runtime variables with `--env-file .env.local` or configure them in your hosting provider.
+
+GitHub Actions builds and smoke-tests the image on pull requests and publishes successful builds from `main` to GitHub Container Registry. Use the commit SHA as the image tag for a reproducible deployment, or pull `latest`:
+
+```bash
+docker pull ghcr.io/neitong/keohengneitong:latest
+docker run --rm -p 3000:3000 ghcr.io/neitong/keohengneitong:latest
+```
+
+For GitHub forks, the registry image path follows the fork's owner and repository name in lowercase. Private packages require authentication before pulling. The [public portfolio](https://keohengneitong.vercel.app) deploys from `main` through Vercel's Git integration.
+
 ## Costs
 
 - OpenAI API: ~$5

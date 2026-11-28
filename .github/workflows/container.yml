@@ -1,0 +1,53 @@
+name: Container
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+concurrency:
+  group: container-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Build image
+        run: docker build --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" --tag portfolio:test .
+
+      - name: Smoke-test routes and static assets
+        run: |
+          docker run --detach --name portfolio --publish 127.0.0.1:3000:3000 portfolio:test
+          curl --fail --silent --show-error --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/ --output homepage.html
+          for path in /projects /blog /vercel.svg; do
+            curl --fail --silent --show-error "http://127.0.0.1:3000$path" --output /dev/null
+          done
+          static_asset=$(grep -oE '/_next/static/[^" ]+\.css' homepage.html | head -n 1)
+          test -n "$static_asset"
+          curl --fail --silent --show-error "http://127.0.0.1:3000$static_asset" --output /dev/null
+
+      - name: Show container logs on failure
+        if: failure()
+        run: docker logs portfolio || true
+
+      - name: Publish image to GitHub Container Registry
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          image="ghcr.io/${GITHUB_REPOSITORY,,}"
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          docker tag portfolio:test "$image:$GITHUB_SHA"
+          docker tag portfolio:test "$image:latest"
+          docker push "$image:$GITHUB_SHA"
+          docker push "$image:latest"
