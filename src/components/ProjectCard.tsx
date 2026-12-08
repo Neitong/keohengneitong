@@ -14,16 +14,18 @@ import ImageWithSkeleton from "./ImageWithSkeleton";
 
 interface Props {
   project: Project;
+  priority?: boolean;
 }
 
-export function ProjectCard({ project }: Props) {
-  const { name, href, description, image, tags, links } = project;
+export function ProjectCard({ project, priority }: Props) {
+  const { slug, name, description, image, tags, links } = project;
+  const href = `/projects/${slug}`;
 
   return (
     <Card className="flex flex-col">
       <CardHeader>
         {image && (
-          <Link href={href || image}>
+          <Link href={href}>
             <ImageWithSkeleton
               src={image}
               alt={name}
@@ -31,6 +33,7 @@ export function ProjectCard({ project }: Props) {
               height={300}
               sizes="(max-width: 640px) calc(100vw - 4rem), 344px"
               quality={75}
+              priority={priority}
               containerClassName="h-40 w-full"
               className="h-40 w-full object-cover object-top"
             />
@@ -38,10 +41,17 @@ export function ProjectCard({ project }: Props) {
         )}
       </CardHeader>
       <CardContent className="flex flex-col gap-2">
-        <CardTitle>{name}</CardTitle>
+        <CardTitle>
+          <Link href={href} className="hover:underline">
+            {name}
+          </Link>
+        </CardTitle>
         <Markdown className="prose max-w-full text-pretty font-sans text-xs text-muted-foreground dark:prose-invert">
           {description}
         </Markdown>
+        <Link href={href} className="link -my-1 py-1 text-xs font-semibold">
+          Explore project →
+        </Link>
       </CardContent>
       <CardFooter className="flex h-full flex-col items-start justify-between gap-4">
         {tags && tags.length > 0 && (

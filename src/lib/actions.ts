@@ -2,7 +2,7 @@
 
 import { Resend } from "resend";
 import { z } from "zod";
-import { ContactFormSchema } from "./schemas";
+import { ContactFormSchema } from "./contact-schema";
 
 function getResendClient() {
   const apiKey = process.env.RESEND_API_KEY;

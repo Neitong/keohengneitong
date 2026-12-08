@@ -36,8 +36,8 @@ async function pushContent(): Promise<void> {
     // Get API key from environment
     const apiKey = process.env.TACOS_API_KEY;
     if (!apiKey) {
-      console.error("Error: TACOS_API_KEY environment variable not set");
-      process.exit(1);
+      console.warn("TACOS_API_KEY is not set, skipping content push");
+      return;
     }
 
     // Get backend URL from environment or use default

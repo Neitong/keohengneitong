@@ -12,20 +12,20 @@ export default function TimelineItem({ experience }: Props) {
   const { name, href, logo, positions } = experience;
 
   return (
-    <li className="relative ml-10 py-4">
+    <li className="relative ml-8 py-4 sm:ml-10">
       <Link
         href={href}
         target="_blank"
         rel="noreferrer"
-        className="absolute -left-16 top-4 flex items-center justify-center rounded-full bg-white"
+        className="absolute -left-[3.25rem] top-4 flex items-center justify-center rounded-full bg-white sm:-left-16"
       >
-        <Avatar className="size-12 border">
+        <Avatar className="size-10 border sm:size-12">
           <AvatarImage
             src={logo}
             alt={name}
             loading="lazy"
             decoding="async"
-            className="bg-background object-contain"
+            className="bg-white object-contain p-1"
           />
           <AvatarFallback>{name[0]}</AvatarFallback>
         </Avatar>
@@ -41,7 +41,7 @@ export default function TimelineItem({ experience }: Props) {
                 <p className="text-sm font-medium leading-none text-muted-foreground">
                   {position.title}
                 </p>
-                <time className="whitespace-nowrap pr-8 text-xs tabular-nums text-muted-foreground">
+                <time className="whitespace-nowrap pr-4 text-xs tabular-nums text-muted-foreground sm:pr-8">
                   <span>{position.start}</span>
                   <span>{" - "}</span>
                   <span>{position.end ?? "Present"}</span>
@@ -52,7 +52,7 @@ export default function TimelineItem({ experience }: Props) {
                   {position.description.map((desc, i) => (
                     <li
                       key={i}
-                      className="prose pr-8 text-sm dark:prose-invert"
+                      className="prose pr-4 text-sm dark:prose-invert sm:pr-8"
                     >
                       {desc}
                     </li>

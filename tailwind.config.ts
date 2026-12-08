@@ -90,12 +90,12 @@ const config: Config = {
     // Custom plugin for iOS-specific improvements
     function ({ addUtilities }: { addUtilities: any }) {
       addUtilities({
+        // iOS zooms the page when a focused field is under 16px, including
+        // phones held sideways, so key this on touch rather than width
         ".ios-prevent-zoom": {
-          "@media (max-width: 639px)": {
+          "font-size": "0.875rem !important",
+          "@media (pointer: coarse), (max-width: 639px)": {
             "font-size": "16px !important",
-          },
-          "@media (min-width: 640px)": {
-            "font-size": "0.875rem !important",
           },
         },
         ".touch-target": {

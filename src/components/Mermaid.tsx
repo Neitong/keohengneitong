@@ -2,7 +2,6 @@
 
 import { useEffect, useId, useState } from "react";
 import { useTheme } from "next-themes";
-import mermaid from "mermaid";
 import { cn } from "@/lib/utils";
 
 type MermaidProps = {
@@ -21,14 +20,16 @@ export default function Mermaid({ chart, className }: MermaidProps) {
 
     let cancelled = false;
 
-    mermaid.initialize({
-      startOnLoad: false,
-      securityLevel: "loose",
-      theme: resolvedTheme === "dark" ? "dark" : "default",
-    });
-
-    mermaid
-      .render(id, chart)
+    // Loaded on demand so posts without a diagram do not download Mermaid
+    import("mermaid")
+      .then(({ default: mermaid }) => {
+        mermaid.initialize({
+          startOnLoad: false,
+          securityLevel: "loose",
+          theme: resolvedTheme === "dark" ? "dark" : "default",
+        });
+        return mermaid.render(id, chart);
+      })
       .then(({ svg }) => {
         if (!cancelled) {
           setSvg(svg);

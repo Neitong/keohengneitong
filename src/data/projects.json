@@ -1,9 +1,10 @@
 {
   "projects": [
     {
+      "slug": "komplex",
       "name": "KOMPLEX",
       "description": "A web and mobile application educational platform for khmer students with curriculum aligned interactive lessons, utilities, tutor AI and community features.",
-      "image": "/new-img/komplex.png",
+      "image": "/new-img/komplex/cover.png",
       "tags": [
         "Next.js",
         "React Native/Expo",
@@ -25,6 +26,88 @@
           "name": "Source",
           "href": "https://github.com/KOMPLEX-KH/KOMPLEX.git",
           "icon": "github"
+        }
+      ],
+      "screens": [
+        {
+          "title": "Home",
+          "description": "The starting point for Cambodian students, built around the Ministry of Education, Youth and Sport curriculum.",
+          "image": "/new-img/komplex/home.png",
+          "width": 2519,
+          "height": 1469
+        },
+        {
+          "title": "Lessons",
+          "description": "Math, physics, chemistry and biology for grades 9 to 12, organised by chapter, with visual models beside the text.",
+          "image": "/new-img/komplex/lessons.png",
+          "width": 2519,
+          "height": 1473
+        },
+        {
+          "title": "Discussion forum",
+          "description": "Students ask questions and share knowledge, with math notation in posts and filters by subject and type.",
+          "image": "/new-img/komplex/forum.png",
+          "width": 2519,
+          "height": 1465
+        },
+        {
+          "title": "Videos",
+          "description": "Lesson videos that can be searched, watched and uploaded.",
+          "image": "/new-img/komplex/videos.png",
+          "width": 2518,
+          "height": 1465
+        },
+        {
+          "title": "Library",
+          "description": "Textbooks and study guides, next to formula and score calculation tools.",
+          "image": "/new-img/komplex/library.png",
+          "width": 2520,
+          "height": 1472
+        }
+      ]
+    },
+    {
+      "slug": "jou-em",
+      "name": "Jou Em (ជូរអែម)",
+      "description": "A fruit-merging puzzle game rooted in Cambodian culture. Drop and stack fruits inside a stone container in a temple jungle, merge identical ones into bigger fruits, and climb the leaderboard without overflowing. Built as a team of three for a Year 3 game development project at CADT.",
+      "image": "/new-img/jou-em/cover.png",
+      "tags": ["Unity", "C#", "Express.js", "MongoDB"],
+      "links": [],
+      "screens": [
+        {
+          "title": "Main menu",
+          "description": "Start a game, open the leaderboard or read about the team.",
+          "image": "/new-img/jou-em/menu.png",
+          "width": 590,
+          "height": 1108
+        },
+        {
+          "title": "Gameplay",
+          "description": "Drop fruits into the stone container and merge matching pairs into bigger ones.",
+          "image": "/new-img/jou-em/gameplay.png",
+          "width": 628,
+          "height": 1094
+        },
+        {
+          "title": "Game over",
+          "description": "The final score, with the choice to play again or stop.",
+          "image": "/new-img/jou-em/game-over.png",
+          "width": 626,
+          "height": 1120
+        },
+        {
+          "title": "Leaderboard",
+          "description": "Players ranked by score.",
+          "image": "/new-img/jou-em/leaderboard.png",
+          "width": 1118,
+          "height": 2140
+        },
+        {
+          "title": "About",
+          "description": "The game's objective and the team behind it.",
+          "image": "/new-img/jou-em/about.png",
+          "width": 1076,
+          "height": 2108
         }
       ]
     }

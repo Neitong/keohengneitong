@@ -1,18 +1,6 @@
 import dynamicIconImports from "lucide-react/dynamicIconImports";
 import { z } from "zod";
 
-export const ContactFormSchema = z.object({
-  name: z
-    .string()
-    .min(1, { message: "Name is required." })
-    .min(2, { message: "Must be at least 2 characters." }),
-  email: z
-    .string()
-    .min(1, { message: "Email is required." })
-    .email("Invalid email."),
-  message: z.string().min(1, { message: "Message is required." }),
-});
-
 const iconLink = z.object({
   name: z.string(),
   href: z.string().url(),
@@ -20,13 +8,23 @@ const iconLink = z.object({
 });
 export type IconLink = z.infer<typeof iconLink>;
 
+const projectScreen = z.object({
+  title: z.string(),
+  description: z.string(),
+  image: z.string(),
+  width: z.number(),
+  height: z.number(),
+});
+export type ProjectScreen = z.infer<typeof projectScreen>;
+
 const project = z.object({
+  slug: z.string(),
   name: z.string(),
   description: z.string(),
-  href: z.string().url().optional(),
   image: z.string().optional(),
   tags: z.array(z.string()),
   links: z.array(iconLink),
+  screens: z.array(projectScreen).optional(),
 });
 export const projectSchema = z.object({ projects: z.array(project) });
 export type Project = z.infer<typeof project>;

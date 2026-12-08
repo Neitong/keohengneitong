@@ -14,21 +14,23 @@ export default function ThemeToggle() {
   }, []);
 
   if (!mounted) {
-    return null;
+    // Reserve the space so the menu bar does not shift on load
+    return <div className="size-9" aria-hidden="true" />;
   }
 
   return (
     <Button
       size="icon"
       variant="ghost"
+      className="size-9 rounded-full"
       onClick={() => {
         setTheme(resolvedTheme === "dark" ? "light" : "dark");
       }}
     >
       {resolvedTheme === "dark" ? (
-        <SunIcon className="size-4 text-orange-300" />
+        <SunIcon className="size-[18px]" />
       ) : (
-        <MoonIcon className="size-4 text-indigo-500" />
+        <MoonIcon className="size-[18px]" />
       )}
       <span className="sr-only">Theme Toggle</span>
     </Button>

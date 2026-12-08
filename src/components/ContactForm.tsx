@@ -1,7 +1,7 @@
 "use client";
 
 import { sendEmail } from "@/lib/actions";
-import { ContactFormSchema } from "@/lib/schemas";
+import { ContactFormSchema } from "@/lib/contact-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { PaperPlaneIcon, ReloadIcon } from "@radix-ui/react-icons";
 import Link from "next/link";
@@ -118,7 +118,7 @@ export default function ContactForm() {
           </div>
 
           {/* Message */}
-          <div className="h-32 sm:col-span-2">
+          <div className="min-h-32 sm:col-span-2">
             <Textarea
               rows={4}
               placeholder="Drop a note with any website feedback or career opportunities, or just say hi. Where are you from? 😊"

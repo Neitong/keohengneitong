@@ -1,5 +1,6 @@
 "use client";
 
+import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ThemeProvider, useTheme } from "next-themes";
 import React, { useEffect } from "react";
 import { Toaster } from "sonner";
@@ -13,7 +14,7 @@ export default function Providers({ children }: { children: React.ReactNode }) {
       disableTransitionOnChange
     >
       <ThemeColorUpdater />
-      {children}
+      <LanguageProvider>{children}</LanguageProvider>
       <ToastProvider />
     </ThemeProvider>
   );
