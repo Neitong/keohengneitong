@@ -7,12 +7,19 @@
       "positions": [
         {
           "title": "Frontend Developer",
+          "titleKm": "អ្នកអភិវឌ្ឍន៍ Frontend",
           "start": "Aug 2025",
           "description": [
             "STEM Learning platform for the Khmer national curriculum, transforming passive memorization to active understanding.",
             "Created user-friendly interfaces and improved learning experience through thoughtful design decisions.",
             "Authored lesson content and designed intuitive UI/UX to create engaging and user-friendly learning experiences for students.",
             "Participated in designing the mobile home screen interface using React Native, focusing on intuitive layout and seamless user experience."
+          ],
+          "descriptionKm": [
+            "វេទិកាសិក្សា STEM សម្រាប់កម្មវិធីសិក្សាជាតិខ្មែរ ដែលប្តូរពីការទន្ទេញចាំ ទៅជាការយល់ដឹងពិតប្រាកដ។",
+            "បង្កើតផ្ទាំងប្រើប្រាស់ដែលងាយស្រួល និងលើកកម្ពស់បទពិសោធន៍សិក្សា តាមរយៈការរចនាដែលបានគិតគូរយ៉ាងល្អិតល្អន់។",
+            "សរសេរខ្លឹមសារមេរៀន និងរចនា UI/UX ដែលងាយយល់ ដើម្បីឱ្យសិស្សរៀនដោយចំណាប់អារម្មណ៍ និងងាយស្រួល។",
+            "ចូលរួមរចនាទំព័រដើមនៃកម្មវិធីទូរសព្ទដៃ ដោយប្រើ React Native ផ្តោតលើប្លង់ងាយយល់ និងការប្រើប្រាស់រលូន។"
           ]
         }
       ]

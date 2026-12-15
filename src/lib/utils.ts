@@ -5,12 +5,32 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-export function formatDate(date: string) {
-  return new Date(date).toLocaleDateString("en-US", {
+export function formatDate(date: string, locale: "en-US" | "km-KH" = "en-US") {
+  return new Date(date).toLocaleDateString(locale, {
     day: "numeric",
     month: "long",
     year: "numeric",
   });
+}
+
+const khmerMonths: Record<string, string> = {
+  Jan: "មករា",
+  Feb: "កុម្ភៈ",
+  Mar: "មីនា",
+  Apr: "មេសា",
+  May: "ឧសភា",
+  Jun: "មិថុនា",
+  Jul: "កក្កដា",
+  Aug: "សីហា",
+  Sep: "កញ្ញា",
+  Oct: "តុលា",
+  Nov: "វិច្ឆិកា",
+  Dec: "ធ្នូ",
+};
+
+// "Aug 2025" -> "សីហា 2025", for the short dates in src/data
+export function toKhmerMonth(date: string) {
+  return date.replace(/^[A-Z][a-z]{2}/, (month) => khmerMonths[month] ?? month);
 }
 
 const compactNumberFormatter = new Intl.NumberFormat("en-US", {

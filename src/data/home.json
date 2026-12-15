@@ -1,12 +1,17 @@
 {
   "introduction": {
     "greeting": "I'm Neitong 👋",
+    "greetingKm": "ខ្ញុំឈ្មោះ Neitong 👋",
     "description": "Backend by profession, full-stack by passion. I build and self-host the lot.",
+    "descriptionKm": "ជំនាញខាង backend ស្រឡាញ់ full-stack។ ខ្ញុំបង្កើត និង host ដោយខ្លួនឯងទាំងអស់។",
     "chatPrompt": "",
     "escalation": {
       "text": "For any escalations, please find my",
+      "textKm": "សម្រាប់បញ្ហាបន្ទាន់ សូមទៅកាន់",
       "linkText": "contact",
-      "suffix": " to me instead."
+      "linkTextKm": "ទំនាក់ទំនង",
+      "suffix": " to me instead.",
+      "suffixKm": "របស់ខ្ញុំជំនួសវិញ។"
     }
   },
   "escalationLink": {

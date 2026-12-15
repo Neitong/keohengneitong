@@ -1,5 +1,6 @@
 "use client";
 
+import T from "@/components/T";
 import { formatViews } from "@/lib/utils";
 import { useEffect, useState } from "react";
 
@@ -51,5 +52,9 @@ export default function ViewCounter({ slug, initialCount }: Props) {
     };
   }, [slug]);
 
-  return <span>{formatViews(count)} views</span>;
+  return (
+    <span>
+      {formatViews(count)} <T en="views" km="ទស្សនា" />
+    </span>
+  );
 }

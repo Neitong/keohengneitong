@@ -11,6 +11,11 @@ import Link from "next/link";
 import Markdown from "react-markdown";
 import Icon from "./Icon";
 import ImageWithSkeleton from "./ImageWithSkeleton";
+import ProjectLink from "./project/ProjectLink";
+import T from "./T";
+
+const descriptionClass =
+  "prose max-w-full text-pretty font-sans text-xs text-muted-foreground dark:prose-invert";
 
 interface Props {
   project: Project;
@@ -18,14 +23,13 @@ interface Props {
 }
 
 export function ProjectCard({ project, priority }: Props) {
-  const { slug, name, description, image, tags, links } = project;
-  const href = `/projects/${slug}`;
+  const { name, description, descriptionKm, image, tags, links } = project;
 
   return (
-    <Card className="flex flex-col">
+    <Card className="flex flex-col" data-project-card={project.slug}>
       <CardHeader>
         {image && (
-          <Link href={href}>
+          <ProjectLink project={project}>
             <ImageWithSkeleton
               src={image}
               alt={name}
@@ -37,21 +41,29 @@ export function ProjectCard({ project, priority }: Props) {
               containerClassName="h-40 w-full"
               className="h-40 w-full object-cover object-top"
             />
-          </Link>
+          </ProjectLink>
         )}
       </CardHeader>
       <CardContent className="flex flex-col gap-2">
         <CardTitle>
-          <Link href={href} className="hover:underline">
+          <ProjectLink project={project} className="hover:underline">
             {name}
-          </Link>
+          </ProjectLink>
         </CardTitle>
-        <Markdown className="prose max-w-full text-pretty font-sans text-xs text-muted-foreground dark:prose-invert">
-          {description}
-        </Markdown>
-        <Link href={href} className="link -my-1 py-1 text-xs font-semibold">
-          Explore project →
-        </Link>
+        <T
+          en={<Markdown className={descriptionClass}>{description}</Markdown>}
+          km={
+            descriptionKm && (
+              <Markdown className={descriptionClass}>{descriptionKm}</Markdown>
+            )
+          }
+        />
+        <ProjectLink
+          project={project}
+          className="link -my-1 py-1 text-xs font-semibold"
+        >
+          <T en="Explore project →" km="មើលគម្រោង →" />
+        </ProjectLink>
       </CardContent>
       <CardFooter className="flex h-full flex-col items-start justify-between gap-4">
         {tags && tags.length > 0 && (
@@ -73,7 +85,7 @@ export function ProjectCard({ project, priority }: Props) {
               <Link href={link?.href} key={idx} target="_blank">
                 <Badge key={idx} className="flex gap-2 px-2 py-1 text-[10px]">
                   <Icon name={link.icon} className="size-3" />
-                  {link.name}
+                  <T en={link.name} km={link.nameKm} />
                 </Badge>
               </Link>
             ))}

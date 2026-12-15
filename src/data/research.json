@@ -1,0 +1,112 @@
+{
+  "research": [
+    {
+      "name": "Quantum Secret Sharing",
+      "nameKm": "ការចែករំលែកសម្ងាត់ដោយកង់ទិច",
+      "href": "https://github.com/RaksaOC/quantum-secret-sharing",
+      "logo": "/img/research/quantum.svg",
+      "positions": [
+        {
+          "title": "Quantum Computing capstone, team of six",
+          "titleKm": "គម្រោងបញ្ចប់មុខវិជ្ជា Quantum Computing ក្រុម ៦ នាក់",
+          "start": "Nov 2026",
+          "end": "Dec 2026",
+          "description": [
+            "A vault that encrypts a PDF and splits its key between several people using simulated GHZ quantum states, so it opens only when enough of them agree.",
+            "An eavesdropper raises the error rate from about 0% to about 25%, so the system notices and stops before any key is shared.",
+            "I built the evaluation module, which tests randomness, correctness and security, and helped connect the quantum protocol to the working vault."
+          ],
+          "descriptionKm": [
+            "ទូសុវត្ថិភាពឌីជីថលដែលអ៊ិនគ្រីបឯកសារ PDF ហើយបំបែកសោទៅឱ្យមនុស្សច្រើននាក់ ដោយប្រើស្ថានភាពកង់ទិច GHZ ក្នុងកម្មវិធីត្រាប់ (simulator)។ វាបើកបានតែពេលមានអ្នកយល់ព្រមគ្រប់ចំនួន។",
+            "បើមានអ្នកលួចស្តាប់ អត្រាកំហុសកើនពីប្រហែល 0% ដល់ប្រហែល 25% ដូច្នេះប្រព័ន្ធដឹង ហើយឈប់មុនពេលចែករំលែកសោ។",
+            "ខ្ញុំបានបង្កើតផ្នែកវាយតម្លៃ ដែលសាកល្បងភាពចៃដន្យ ភាពត្រឹមត្រូវ និងសុវត្ថិភាព ព្រមទាំងជួយភ្ជាប់ប្រូតូកូលកង់ទិចទៅនឹងកម្មវិធី។"
+          ],
+          "links": [
+            {
+              "name": "Live demo",
+              "nameKm": "សាកល្បងប្រើ",
+              "href": "https://qss.chanraksa.com",
+              "icon": "globe"
+            },
+            {
+              "name": "Source",
+              "nameKm": "កូដប្រភព",
+              "href": "https://github.com/RaksaOC/quantum-secret-sharing",
+              "icon": "github"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Smart Food Delivery Time Prediction",
+      "nameKm": "ការព្យាករណ៍ពេលវេលាដឹកជញ្ជូនអាហារ",
+      "href": "https://github.com/Neitong-Keo/Smart-food-delivery-Time-Prediction",
+      "logo": "/img/research/delivery.svg",
+      "positions": [
+        {
+          "title": "Machine Learning project, team of three",
+          "titleKm": "គម្រោង Machine Learning ក្រុម ៣ នាក់",
+          "start": "Nov 2026",
+          "end": "Dec 2026",
+          "description": [
+            "A web app that predicts how many minutes a food order will take, using the road route, traffic, weather and the assigned rider.",
+            "Compared five models on 36,416 real orders. The best, XGBoost, is off by 3.9 minutes on average, against 7.3 for the simple baseline.",
+            "I led the data work: cleaning the Zomato dataset, exploring it and training the first baseline. I also worked on the website."
+          ],
+          "descriptionKm": [
+            "កម្មវិធីគេហទំព័រដែលព្យាករណ៍ថាការដឹកអាហារនឹងចំណាយពេលប៉ុន្មាននាទី ដោយផ្អែកលើផ្លូវ ចរាចរណ៍ អាកាសធាតុ និងអ្នកដឹកជញ្ជូន។",
+            "ប្រៀបធៀបម៉ូដែលប្រាំលើការបញ្ជាទិញពិត 36,416។ ម៉ូដែលល្អបំផុតគឺ XGBoost ខុសជាមធ្យម 3.9 នាទី ធៀបនឹង 7.3 នាទីសម្រាប់ម៉ូដែលគោលសាមញ្ញ។",
+            "ខ្ញុំដឹកនាំការងារទិន្នន័យ៖ សម្អាត និងវិភាគសំណុំទិន្នន័យ Zomato ព្រមទាំងបង្វឹកម៉ូដែលគោលដំបូង។ ខ្ញុំក៏បានចូលរួមបង្កើតគេហទំព័រផងដែរ។"
+          ],
+          "links": [
+            {
+              "name": "Report (PDF)",
+              "nameKm": "របាយការណ៍ (PDF)",
+              "href": "https://github.com/Neitong-Keo/Smart-food-delivery-Time-Prediction/blob/main/report/ML_Report.pdf",
+              "icon": "file-text"
+            },
+            {
+              "name": "Source",
+              "nameKm": "កូដប្រភព",
+              "href": "https://github.com/Neitong-Keo/Smart-food-delivery-Time-Prediction",
+              "icon": "github"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Open Source Project Discovery",
+      "nameKm": "ការស្វែងរកគម្រោងកូដចំហ",
+      "href": "https://github.com/RaksaOC/Open-Source-Project-Discovery",
+      "logo": "/img/research/discovery.svg",
+      "positions": [
+        {
+          "title": "Information Retrieval project, team of six",
+          "titleKm": "គម្រោង Information Retrieval ក្រុម ៦ នាក់",
+          "start": "Nov 2026",
+          "end": "Dec 2026",
+          "description": [
+            "A search engine that finds GitHub projects from a plain sentence describing what you want to build.",
+            "Searches 8,223 repositories with five methods: Boolean, TF-IDF, BM25, semantic and a hybrid of the last two.",
+            "I built the admin system, where the team manages the collected repositories, runs the data pipeline, and publishes or rolls back search indexes."
+          ],
+          "descriptionKm": [
+            "ម៉ាស៊ីនស្វែងរកដែលរកគម្រោង GitHub ពីប្រយោគធម្មតា ដែលពណ៌នាអំពីអ្វីដែលអ្នកចង់បង្កើត។",
+            "ស្វែងរកក្នុង repository ចំនួន 8,223 ដោយវិធីប្រាំ៖ Boolean, TF-IDF, BM25, semantic និង hybrid ដែលរួមបញ្ចូលវិធីពីរចុងក្រោយ។",
+            "ខ្ញុំបានបង្កើតប្រព័ន្ធគ្រប់គ្រង ដែលក្រុមប្រើសម្រាប់គ្រប់គ្រង repository ដែលប្រមូលបាន ដំណើរការទិន្នន័យ និងបោះផ្សាយ ឬត្រឡប់ទៅសន្ទស្សន៍ស្វែងរកមុនវិញ។"
+          ],
+          "links": [
+            {
+              "name": "Source",
+              "nameKm": "កូដប្រភព",
+              "href": "https://github.com/RaksaOC/Open-Source-Project-Discovery",
+              "icon": "github"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

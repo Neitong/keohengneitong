@@ -4,7 +4,12 @@
       "slug": "komplex",
       "name": "KOMPLEX",
       "description": "A web and mobile application educational platform for khmer students with curriculum aligned interactive lessons, utilities, tutor AI and community features.",
+      "descriptionKm": "វេទិកាអប់រំលើគេហទំព័រ និងទូរសព្ទដៃ សម្រាប់សិស្សខ្មែរ មានមេរៀនអន្តរកម្មស្របតាមកម្មវិធីសិក្សា ឧបករណ៍ជំនួយ គ្រូ AI និងសហគមន៍សិក្សា។",
       "image": "/new-img/komplex/cover.png",
+      "color": {
+        "background": [247, 66, 51],
+        "accent": [250, 100, 78]
+      },
       "tags": [
         "Next.js",
         "React Native/Expo",
@@ -19,11 +24,13 @@
       "links": [
         {
           "name": "Website",
+          "nameKm": "គេហទំព័រ",
           "href": "https://komplex.app",
           "icon": "globe"
         },
         {
           "name": "Source",
+          "nameKm": "កូដប្រភព",
           "href": "https://github.com/KOMPLEX-KH/KOMPLEX.git",
           "icon": "github"
         }
@@ -31,35 +38,45 @@
       "screens": [
         {
           "title": "Home",
+          "titleKm": "ទំព័រដើម",
           "description": "The starting point for Cambodian students, built around the Ministry of Education, Youth and Sport curriculum.",
+          "descriptionKm": "ចំណុចចាប់ផ្តើមសម្រាប់សិស្សកម្ពុជា រៀបចំតាមកម្មវិធីសិក្សារបស់ក្រសួងអប់រំ យុវជន និងកីឡា។",
           "image": "/new-img/komplex/home.png",
           "width": 2519,
           "height": 1469
         },
         {
           "title": "Lessons",
+          "titleKm": "មេរៀន",
           "description": "Math, physics, chemistry and biology for grades 9 to 12, organised by chapter, with visual models beside the text.",
+          "descriptionKm": "គណិតវិទ្យា រូបវិទ្យា គីមីវិទ្យា និងជីវវិទ្យា ថ្នាក់ទី៩ ដល់ទី១២ រៀបចំតាមជំពូក មានគំរូរូបភាពនៅក្បែរអត្ថបទ។",
           "image": "/new-img/komplex/lessons.png",
           "width": 2519,
           "height": 1473
         },
         {
           "title": "Discussion forum",
+          "titleKm": "វេទិកាពិភាក្សា",
           "description": "Students ask questions and share knowledge, with math notation in posts and filters by subject and type.",
+          "descriptionKm": "សិស្សសួរសំណួរ និងចែករំលែកចំណេះដឹង អាចសរសេររូបមន្តគណិតវិទ្យា និងចម្រាញ់តាមមុខវិជ្ជា និងប្រភេទ។",
           "image": "/new-img/komplex/forum.png",
           "width": 2519,
           "height": 1465
         },
         {
           "title": "Videos",
+          "titleKm": "វីដេអូ",
           "description": "Lesson videos that can be searched, watched and uploaded.",
+          "descriptionKm": "វីដេអូមេរៀនដែលអាចស្វែងរក មើល និងបង្ហោះបាន។",
           "image": "/new-img/komplex/videos.png",
           "width": 2518,
           "height": 1465
         },
         {
           "title": "Library",
+          "titleKm": "បណ្ណាល័យ",
           "description": "Textbooks and study guides, next to formula and score calculation tools.",
+          "descriptionKm": "សៀវភៅសិក្សា និងឯកសារជំនួយ រួមជាមួយឧបករណ៍គណនារូបមន្ត និងពិន្ទុ។",
           "image": "/new-img/komplex/library.png",
           "width": 2520,
           "height": 1472
@@ -69,45 +86,238 @@
     {
       "slug": "jou-em",
       "name": "Jou Em (ជូរអែម)",
+      "title": "Jou Em",
+      "subtitle": "ជូរអែម",
       "description": "A fruit-merging puzzle game rooted in Cambodian culture. Drop and stack fruits inside a stone container in a temple jungle, merge identical ones into bigger fruits, and climb the leaderboard without overflowing. Built as a team of three for a Year 3 game development project at CADT.",
+      "descriptionKm": "ហ្គេមល្បែងផ្គុំផ្លែឈើដែលផ្អែកលើវប្បធម៌ខ្មែរ។ ទម្លាក់ និងតម្រៀបផ្លែឈើក្នុងធុងថ្ម កណ្តាលព្រៃប្រាសាទ បញ្ចូលផ្លែដូចគ្នាឱ្យទៅជាផ្លែធំជាងមុន ហើយឡើងតារាងពិន្ទុដោយកុំឱ្យហៀរធុង។ បង្កើតដោយក្រុមបីនាក់ សម្រាប់គម្រោងអភិវឌ្ឍហ្គេមឆ្នាំទី៣ នៅ CADT។",
       "image": "/new-img/jou-em/cover.png",
+      "color": {
+        "background": [54, 37, 10],
+        "accent": [43, 83, 66]
+      },
       "tags": ["Unity", "C#", "Express.js", "MongoDB"],
       "links": [],
       "screens": [
         {
           "title": "Main menu",
+          "titleKm": "ម៉ឺនុយមេ",
           "description": "Start a game, open the leaderboard or read about the team.",
-          "image": "/new-img/jou-em/menu.png",
-          "width": 590,
-          "height": 1108
+          "descriptionKm": "ចាប់ផ្តើមលេង បើកតារាងពិន្ទុ ឬអានអំពីក្រុម។",
+          "image": "/new-img/jou-em/menu.webp",
+          "width": 505,
+          "height": 1043
         },
         {
           "title": "Gameplay",
+          "titleKm": "ការលេង",
           "description": "Drop fruits into the stone container and merge matching pairs into bigger ones.",
-          "image": "/new-img/jou-em/gameplay.png",
-          "width": 628,
-          "height": 1094
+          "descriptionKm": "ទម្លាក់ផ្លែឈើចូលក្នុងធុងថ្ម ហើយបញ្ចូលផ្លែដូចគ្នាឱ្យទៅជាផ្លែធំជាងមុន។",
+          "image": "/new-img/jou-em/gameplay.webp",
+          "width": 505,
+          "height": 1043
         },
         {
           "title": "Game over",
+          "titleKm": "ចប់ហ្គេម",
           "description": "The final score, with the choice to play again or stop.",
-          "image": "/new-img/jou-em/game-over.png",
-          "width": 626,
-          "height": 1120
+          "descriptionKm": "ពិន្ទុចុងក្រោយ ជាមួយជម្រើសលេងម្តងទៀត ឬឈប់។",
+          "image": "/new-img/jou-em/game-over.webp",
+          "width": 505,
+          "height": 1043
         },
         {
           "title": "Leaderboard",
+          "titleKm": "តារាងពិន្ទុ",
           "description": "Players ranked by score.",
-          "image": "/new-img/jou-em/leaderboard.png",
-          "width": 1118,
-          "height": 2140
+          "descriptionKm": "អ្នកលេងតម្រៀបតាមពិន្ទុ។",
+          "image": "/new-img/jou-em/leaderboard.webp",
+          "width": 760,
+          "height": 1570
         },
         {
           "title": "About",
+          "titleKm": "អំពីហ្គេម",
           "description": "The game's objective and the team behind it.",
-          "image": "/new-img/jou-em/about.png",
-          "width": 1076,
-          "height": 2108
+          "descriptionKm": "គោលបំណងរបស់ហ្គេម និងក្រុមអ្នកបង្កើត។",
+          "image": "/new-img/jou-em/about.webp",
+          "width": 760,
+          "height": 1570
+        }
+      ]
+    },
+    {
+      "slug": "melodia",
+      "name": "Melodia",
+      "description": "A Spotify-style music app with full playback, playlists and a responsive player. Built end-to-end: the music keeps playing as you move between pages, you can create and manage playlists, and a mini-player follows you around the app.",
+      "descriptionKm": "កម្មវិធីស្តាប់តន្ត្រីបែប Spotify ដែលមានការចាក់ចម្រៀងពេញលេញ បញ្ជីចម្រៀង និងផ្ទាំងចាក់ដែលសមស្របគ្រប់ទំហំអេក្រង់។ បង្កើតពីដើមដល់ចប់៖ ចម្រៀងនៅតែបន្តចាក់ពេលប្តូរទំព័រ អាចបង្កើត និងគ្រប់គ្រងបញ្ជីចម្រៀង ហើយផ្ទាំងចាក់តូចតាមអ្នកគ្រប់ទំព័រ។",
+      "image": "/new-img/melodia/home.webp",
+      "color": {
+        "background": [145, 63, 15],
+        "accent": [141, 73, 52]
+      },
+      "tags": ["MongoDB", "Express.js", "React", "Node.js"],
+      "links": [
+        {
+          "name": "Source",
+          "nameKm": "កូដប្រភព",
+          "href": "https://github.com/R-Seyhak/Melodia-Spotify-clone-",
+          "icon": "github"
+        }
+      ],
+      "screens": [
+        {
+          "title": "Home",
+          "titleKm": "ទំព័រដើម",
+          "description": "Featured charts and today's biggest hits, with your library on the left and the player always at the bottom.",
+          "descriptionKm": "តារាងចម្រៀងពេញនិយម និងចម្រៀងល្បីប្រចាំថ្ងៃ មានបណ្ណាល័យនៅខាងឆ្វេង និងផ្ទាំងចាក់នៅខាងក្រោមជានិច្ច។",
+          "image": "/new-img/melodia/home.webp",
+          "width": 1771,
+          "height": 887
+        }
+      ]
+    },
+    {
+      "slug": "v-menu",
+      "name": "V-Menu",
+      "description": "Digital ordering and management for restaurants. Guests scan a QR code and order from their table, while the kitchen, cashier and owner each get their own view.",
+      "descriptionKm": "ប្រព័ន្ធកុម្ម៉ង់ និងគ្រប់គ្រងឌីជីថលសម្រាប់ភោជនីយដ្ឋាន។ ភ្ញៀវស្កេនកូដ QR ហើយកុម្ម៉ង់ពីតុរបស់ខ្លួន ចំណែកផ្ទះបាយ អ្នកគិតលុយ និងម្ចាស់ហាង មានផ្ទាំងរៀងៗខ្លួន។",
+      "image": "/new-img/v-menu/cover.webp",
+      "color": {
+        "background": [14, 70, 33],
+        "accent": [13, 100, 70]
+      },
+      "tags": ["Next.js", "Express", "TypeScript", "MongoDB", "Firebase Auth"],
+      "links": [],
+      "screens": [
+        {
+          "title": "Home",
+          "titleKm": "ទំព័រដើម",
+          "description": "Where restaurant owners learn what V-Menu does and create their first restaurant.",
+          "descriptionKm": "កន្លែងដែលម្ចាស់ភោជនីយដ្ឋានស្វែងយល់ពី V-Menu និងបង្កើតភោជនីយដ្ឋានដំបូងរបស់ពួកគេ។",
+          "image": "/new-img/v-menu/home.webp",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "title": "Guest menu",
+          "titleKm": "ម៉ឺនុយភ្ញៀវ",
+          "description": "Guests scan the QR code on their table, browse the dishes and order from their own phone.",
+          "descriptionKm": "ភ្ញៀវស្កេនកូដ QR នៅលើតុ មើលមុខម្ហូប និងកុម្ម៉ង់ពីទូរសព្ទរបស់ខ្លួន។",
+          "image": "/new-img/v-menu/guest.webp",
+          "width": 647,
+          "height": 1400
+        },
+        {
+          "title": "Kitchen dashboard",
+          "titleKm": "ផ្ទាំងផ្ទះបាយ",
+          "description": "New orders arrive with the table number, the dishes and how long they have been waiting.",
+          "descriptionKm": "ការកុម្ម៉ង់ថ្មីបង្ហាញលេខតុ មុខម្ហូប និងរយៈពេលដែលបានរង់ចាំ។",
+          "image": "/new-img/v-menu/kitchen.webp",
+          "width": 1600,
+          "height": 1250
+        },
+        {
+          "title": "Owner dashboard",
+          "titleKm": "ផ្ទាំងម្ចាស់ហាង",
+          "description": "Active tables, unpaid orders and completed payments, with the menu, tables and staff managed in one place.",
+          "descriptionKm": "តុដែលកំពុងប្រើ ការកុម្ម៉ង់មិនទាន់បង់ប្រាក់ និងការបង់ប្រាក់រួច ព្រមទាំងគ្រប់គ្រងម៉ឺនុយ តុ និងបុគ្គលិកនៅកន្លែងតែមួយ។",
+          "image": "/new-img/v-menu/owner.webp",
+          "width": 1600,
+          "height": 922
+        },
+        {
+          "title": "Guided tour",
+          "titleKm": "ដំណើរណែនាំ",
+          "description": "A ten-step tour that explains what the system does and how its parts fit together.",
+          "descriptionKm": "ការណែនាំ ១០ ជំហាន ដែលពន្យល់ថាប្រព័ន្ធធ្វើអ្វីខ្លះ និងផ្នែកនីមួយៗភ្ជាប់គ្នាដូចម្តេច។",
+          "image": "/new-img/v-menu/tour.webp",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "title": "Three services",
+          "titleKm": "សេវាកម្មបី",
+          "description": "Restaurant, menu and order run as separate Express services, each with its own database, behind one Next.js app.",
+          "descriptionKm": "ភោជនីយដ្ឋាន ម៉ឺនុយ និងការកុម្ម៉ង់ ដំណើរការជាសេវាកម្ម Express ដាច់ដោយឡែក មានមូលដ្ឋានទិន្នន័យរៀងខ្លួន នៅពីក្រោយកម្មវិធី Next.js តែមួយ។",
+          "image": "/new-img/v-menu/architecture.webp",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "title": "Placing an order",
+          "titleKm": "ការកុម្ម៉ង់",
+          "description": "The order service checks the table and the real prices with the other services before it saves anything.",
+          "descriptionKm": "សេវាកម្មកុម្ម៉ង់ផ្ទៀងផ្ទាត់តុ និងតម្លៃពិតជាមួយសេវាកម្មផ្សេងទៀត មុនពេលរក្សាទុក។",
+          "image": "/new-img/v-menu/order-flow.webp",
+          "width": 1600,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "slug": "grand-cineplex",
+      "name": "Grand Cineplex",
+      "description": "A cinema operations web app with an interface for every role. Customers pick their seats and pay with ABA PayWay, cashiers handle walk-in bookings, and managers run the cinema.",
+      "descriptionKm": "កម្មវិធីគ្រប់គ្រងរោងភាពយន្ត ដែលមានផ្ទាំងសម្រាប់តួនាទីនីមួយៗ។ អតិថិជនជ្រើសរើសកៅអី និងបង់ប្រាក់តាម ABA PayWay អ្នកគិតលុយកក់សំបុត្រជូនភ្ញៀវនៅនឹងកន្លែង ហើយអ្នកគ្រប់គ្រងមើលការខុសត្រូវរោងទាំងមូល។",
+      "image": "/new-img/grand-cineplex/cover.webp",
+      "color": {
+        "background": [232, 60, 22],
+        "accent": [352, 100, 82]
+      },
+      "tags": ["React", "Express", "PostgreSQL", "ABA PayWay"],
+      "links": [
+        {
+          "name": "Source",
+          "nameKm": "កូដប្រភព",
+          "href": "https://github.com/RaksaOC/Grand-Cineplex",
+          "icon": "github"
+        }
+      ],
+      "screens": [
+        {
+          "title": "Movies",
+          "titleKm": "ភាពយន្ត",
+          "description": "Customers browse what is showing now and what is coming, month by month, or search for a title.",
+          "descriptionKm": "អតិថិជនមើលភាពយន្តដែលកំពុងចាក់បញ្ចាំង និងភាពយន្តដែលនឹងមកដល់តាមខែ ឬស្វែងរកតាមចំណងជើង។",
+          "image": "/new-img/grand-cineplex/movies.webp",
+          "width": 2000,
+          "height": 1002
+        },
+        {
+          "title": "Showtimes",
+          "titleKm": "ម៉ោងបញ្ចាំង",
+          "description": "Each movie lists its showtimes by theater, next to its rating, length and trailer.",
+          "descriptionKm": "ភាពយន្តនីមួយៗបង្ហាញម៉ោងបញ្ចាំងតាមរោង ព្រមទាំងការវាយតម្លៃ រយៈពេល និងវីដេអូសង្ខេប។",
+          "image": "/new-img/grand-cineplex/showtimes.webp",
+          "width": 2000,
+          "height": 992
+        },
+        {
+          "title": "Seat selection",
+          "titleKm": "ជ្រើសរើសកៅអី",
+          "description": "Regular, Premium and VIP seats each have their own price, and booked seats are marked in red.",
+          "descriptionKm": "កៅអីធម្មតា Premium និង VIP មានតម្លៃរៀងៗខ្លួន ហើយកៅអីដែលបានកក់រួចបង្ហាញជាពណ៌ក្រហម។",
+          "image": "/new-img/grand-cineplex/seats.webp",
+          "width": 2000,
+          "height": 991
+        },
+        {
+          "title": "Payment",
+          "titleKm": "ការបង់ប្រាក់",
+          "description": "A clear price breakdown, then the customer scans a KHQR code to pay through ABA PayWay.",
+          "descriptionKm": "បង្ហាញតម្លៃលម្អិត បន្ទាប់មកអតិថិជនស្កេនកូដ KHQR ដើម្បីបង់ប្រាក់តាម ABA PayWay។",
+          "image": "/new-img/grand-cineplex/payment.webp",
+          "width": 2000,
+          "height": 1003
+        },
+        {
+          "title": "Tickets",
+          "titleKm": "សំបុត្រ",
+          "description": "Once the payment goes through, the booking is confirmed and the tickets are ready to print.",
+          "descriptionKm": "ពេលបង់ប្រាក់រួច ការកក់ត្រូវបានបញ្ជាក់ ហើយសំបុត្ររួចរាល់សម្រាប់បោះពុម្ព។",
+          "image": "/new-img/grand-cineplex/tickets.webp",
+          "width": 2000,
+          "height": 984
         }
       ]
     }

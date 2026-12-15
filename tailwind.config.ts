@@ -57,8 +57,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: "var(--font-sans)",
-        serif: "var(--font-serif)",
+        sans: ["var(--font-sans)", "var(--font-khmer)"],
+        serif: ["var(--font-serif)", "var(--font-khmer-title)"],
       },
       keyframes: {
         "accordion-down": {
@@ -87,6 +87,10 @@ const config: Config = {
   plugins: [
     require("tailwindcss-animate"),
     require("@tailwindcss/typography"),
+    // Laptops with little height left under the browser bars
+    function ({ addVariant }: { addVariant: any }) {
+      addVariant("short", "@media (min-width: 1024px) and (max-height: 760px)");
+    },
     // Custom plugin for iOS-specific improvements
     function ({ addUtilities }: { addUtilities: any }) {
       addUtilities({

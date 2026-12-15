@@ -9,12 +9,12 @@ const languages: { code: Language; label: string; name: string }[] = [
 ];
 
 export default function LanguageSwitcher() {
-  const { language, setLanguage } = useLanguage();
+  const { language, setLanguage, t } = useLanguage();
 
   return (
     <div
       role="group"
-      aria-label="Language"
+      aria-label={t("Language", "ភាសា")}
       className="flex items-center rounded-full border border-border p-0.5 dark:border-white/[0.12]"
     >
       {languages.map(({ code, label, name }) => (

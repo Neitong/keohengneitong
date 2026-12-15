@@ -1,15 +1,17 @@
 import { Experience } from "@/lib/schemas";
+import { toKhmerMonth } from "@/lib/utils";
 import Link from "next/link";
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/Avatar";
 import { Badge } from "./ui/Badge";
 import Icon from "./Icon";
+import T from "./T";
 
 interface Props {
   experience: Experience;
 }
 
 export default function TimelineItem({ experience }: Props) {
-  const { name, href, logo, positions } = experience;
+  const { name, nameKm, href, logo, positions } = experience;
 
   return (
     <li className="relative ml-8 py-4 sm:ml-10">
@@ -32,19 +34,32 @@ export default function TimelineItem({ experience }: Props) {
       </Link>
       <div className="flex flex-1 flex-col justify-start gap-2">
         <Link href={href} target="_blank" rel="noreferrer" className="w-fit">
-          <h2 className="text-base font-semibold leading-none">{name}</h2>
+          <h2 className="text-base font-semibold leading-none">
+            <T en={name} km={nameKm} />
+          </h2>
         </Link>
         <div className="flex flex-col gap-2">
           {positions.map((position) => (
             <div key={`${position.title}-${position.start}`}>
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                 <p className="text-sm font-medium leading-none text-muted-foreground">
-                  {position.title}
+                  <T en={position.title} km={position.titleKm} />
                 </p>
                 <time className="whitespace-nowrap pr-4 text-xs tabular-nums text-muted-foreground sm:pr-8">
-                  <span>{position.start}</span>
+                  <span>
+                    <T en={position.start} km={toKhmerMonth(position.start)} />
+                  </span>
                   <span>{" - "}</span>
-                  <span>{position.end ?? "Present"}</span>
+                  <span>
+                    <T
+                      en={position.end ?? "Present"}
+                      km={
+                        position.end
+                          ? toKhmerMonth(position.end)
+                          : "បច្ចុប្បន្ន"
+                      }
+                    />
+                  </span>
                 </time>
               </div>
               {position.description && (
@@ -54,7 +69,7 @@ export default function TimelineItem({ experience }: Props) {
                       key={i}
                       className="prose pr-4 text-sm dark:prose-invert sm:pr-8"
                     >
-                      {desc}
+                      <T en={desc} km={position.descriptionKm?.[i]} />
                     </li>
                   ))}
                 </ul>
@@ -62,14 +77,19 @@ export default function TimelineItem({ experience }: Props) {
               {position.links && position.links.length > 0 && (
                 <div className="mt-2 flex flex-row flex-wrap items-start gap-2">
                   {position.links.map((link) => (
-                    <Link href={link.href} key={link.href}>
+                    <Link
+                      href={link.href}
+                      key={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
                       <Badge title={link.name} className="flex gap-2">
                         <Icon
                           name={link.icon}
                           aria-hidden="true"
                           className="size-3"
                         />
-                        {link.name}
+                        <T en={link.name} km={link.nameKm} />
                       </Badge>
                     </Link>
                   ))}

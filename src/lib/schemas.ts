@@ -1,8 +1,10 @@
 import dynamicIconImports from "lucide-react/dynamicIconImports";
 import { z } from "zod";
 
+// Fields ending in Km are the Khmer text; English is used when one is missing
 const iconLink = z.object({
   name: z.string(),
+  nameKm: z.string().optional(),
   href: z.string().url(),
   icon: z.custom<keyof typeof dynamicIconImports>(),
 });
@@ -10,18 +12,34 @@ export type IconLink = z.infer<typeof iconLink>;
 
 const projectScreen = z.object({
   title: z.string(),
+  titleKm: z.string().optional(),
   description: z.string(),
+  descriptionKm: z.string().optional(),
   image: z.string(),
   width: z.number(),
   height: z.number(),
 });
 export type ProjectScreen = z.infer<typeof projectScreen>;
 
+// Hue, saturation %, lightness %. White text sits on the background colour,
+// so keep it dark or strong.
+const hsl = z.tuple([z.number(), z.number(), z.number()]);
+const projectColor = z.object({ background: hsl, accent: hsl });
+export type ProjectColor = z.infer<typeof projectColor>;
+
 const project = z.object({
   slug: z.string(),
   name: z.string(),
+  // The big heading on the project's page; the name is used when missing
+  title: z.string().optional(),
+  subtitle: z.string().optional(),
   description: z.string(),
+  descriptionKm: z.string().optional(),
   image: z.string().optional(),
+  color: projectColor.default({
+    background: [217, 45, 22],
+    accent: [213, 94, 68],
+  }),
   tags: z.array(z.string()),
   links: z.array(iconLink),
   screens: z.array(projectScreen).optional(),
@@ -31,15 +49,18 @@ export type Project = z.infer<typeof project>;
 
 const experiencePosition = z.object({
   title: z.string(),
+  titleKm: z.string().optional(),
   start: z.string(),
   end: z.string().optional(),
   description: z.array(z.string()).optional(),
+  descriptionKm: z.array(z.string()).optional(),
   links: z.array(iconLink).optional(),
 });
 export type ExperiencePosition = z.infer<typeof experiencePosition>;
 
 const experience = z.object({
   name: z.string(),
+  nameKm: z.string().optional(),
   href: z.string(),
   logo: z.string(),
   positions: z.array(experiencePosition).min(1),
@@ -47,6 +68,7 @@ const experience = z.object({
 export type Experience = z.infer<typeof experience>;
 
 export const careerSchema = z.object({ career: z.array(experience) });
+export const researchSchema = z.object({ research: z.array(experience) });
 export const educationSchema = z
   .object({
     education: z.array(experience).optional(),

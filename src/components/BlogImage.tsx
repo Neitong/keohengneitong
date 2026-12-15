@@ -9,6 +9,7 @@ import {
   DialogPortal,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { cn } from "@/lib/utils";
 import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
@@ -28,6 +29,8 @@ export default function BlogImage({
   height = 800,
   className,
 }: BlogImageProps) {
+  const { t } = useLanguage();
+
   return (
     <Dialog>
       <figure className={cn("mb-16 w-full", className)}>
@@ -35,7 +38,7 @@ export default function BlogImage({
           <button
             type="button"
             className="block w-full cursor-zoom-in text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-            aria-label="View full size"
+            aria-label={t("View full size", "មើលទំហំពេញ")}
           >
             <ImageWithSkeleton
               src={src}
@@ -70,7 +73,7 @@ export default function BlogImage({
                 variant="outline"
                 size="icon"
                 className="bg-background/80 backdrop-blur-sm"
-                aria-label="Close image viewer"
+                aria-label={t("Close image viewer", "បិទរូបភាព")}
               >
                 <X className="h-4 w-4" />
               </Button>

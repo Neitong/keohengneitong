@@ -2,6 +2,7 @@ import { PostSummary } from "@/lib/posts";
 import { formatDate, formatViews } from "@/lib/utils";
 import { Calendar, Clock, Edit3, Eye } from "lucide-react";
 import Link from "next/link";
+import T from "./T";
 import { Badge } from "./ui/Badge";
 import { Card } from "./ui/Card";
 
@@ -33,7 +34,7 @@ export default function Posts({ posts }: Props) {
                           {/* Draft badge */}
                           {post.draft && (
                             <Badge className="bg-orange-500 text-xs text-white">
-                              Draft
+                              <T en="Draft" km="សេចក្តីព្រាង" />
                             </Badge>
                           )}
                         </div>
@@ -74,13 +75,25 @@ export default function Posts({ posts }: Props) {
                             {post.updatedAt ? (
                               <>
                                 <Edit3 className="h-3.5 w-3.5" />
-                                <span className="font-medium">Updated</span>
-                                <span>{formatDate(post.updatedAt)}</span>
+                                <span className="font-medium">
+                                  <T en="Updated" km="កែប្រែ" />
+                                </span>
+                                <span>
+                                  <T
+                                    en={formatDate(post.updatedAt)}
+                                    km={formatDate(post.updatedAt, "km-KH")}
+                                  />
+                                </span>
                               </>
                             ) : (
                               <>
                                 <Calendar className="h-3.5 w-3.5" />
-                                <span>{formatDate(post.publishedAt)}</span>
+                                <span>
+                                  <T
+                                    en={formatDate(post.publishedAt)}
+                                    km={formatDate(post.publishedAt, "km-KH")}
+                                  />
+                                </span>
                               </>
                             )}
                           </div>
@@ -89,13 +102,21 @@ export default function Posts({ posts }: Props) {
                         {/* Reading Time */}
                         <div className="flex items-center gap-1.5">
                           <Clock className="h-3.5 w-3.5" />
-                          <span>{post.readingTime} read</span>
+                          <span>
+                            <T
+                              en={`${post.readingTime} read`}
+                              km={`អាន ${post.readingTime.replace(/ ?min(ute)?s?/, " នាទី")}`}
+                            />
+                          </span>
                         </div>
 
                         {/* Views */}
                         <div className="flex items-center gap-1.5">
                           <Eye className="h-3.5 w-3.5" />
-                          <span>{formatViews(viewCount)} views</span>
+                          <span>
+                            {formatViews(viewCount)}{" "}
+                            <T en="views" km="ទស្សនា" />
+                          </span>
                         </div>
                       </div>
                     </div>

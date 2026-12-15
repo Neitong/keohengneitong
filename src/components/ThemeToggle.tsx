@@ -3,6 +3,7 @@
 import { MoonIcon, SunIcon } from "@radix-ui/react-icons";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
+import T from "./T";
 import { Button } from "./ui/Button";
 
 export default function ThemeToggle() {
@@ -32,7 +33,9 @@ export default function ThemeToggle() {
       ) : (
         <MoonIcon className="size-[18px]" />
       )}
-      <span className="sr-only">Theme Toggle</span>
+      <span className="sr-only">
+        <T en="Theme Toggle" km="ប្តូររូបរាងភ្លឺ ឬងងឹត" />
+      </span>
     </Button>
   );
 }

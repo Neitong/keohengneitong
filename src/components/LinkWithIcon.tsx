@@ -6,7 +6,7 @@ type LinkWithIconProps = {
   href: string;
   icon?: React.ReactNode;
   position: "left" | "right";
-  text?: string;
+  text?: React.ReactNode;
   className?: string;
 };
 

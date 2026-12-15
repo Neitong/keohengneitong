@@ -1,6 +1,7 @@
 import BlogImage from "@/components/BlogImage";
 import LinkWithIcon from "@/components/LinkWithIcon";
 import MDXContent from "@/components/MDXContent";
+import T from "@/components/T";
 import { Badge } from "@/components/ui/Badge";
 import { Separator } from "@/components/ui/Separator";
 import { getPostBySlug, getPosts } from "../../../lib/posts";
@@ -87,7 +88,7 @@ export default async function Post({ params }: { params: { slug: string } }) {
           href="/blog"
           position="left"
           icon={<ArrowLeftIcon className="size-4" />}
-          text="Back to blog"
+          text={<T en="Back to blog" km="ត្រឡប់ទៅប្លុក" />}
           className="text-muted-foreground transition-colors hover:text-foreground"
         />
       </nav>
@@ -101,8 +102,10 @@ export default async function Post({ params }: { params: { slug: string } }) {
                 <div className="flex items-center gap-4">
                   <AlertTriangleIcon className="h-4 w-4 text-orange-600 dark:text-orange-400" />
                   <p className="text-sm leading-relaxed text-orange-700 dark:text-orange-300">
-                    This content is in progress and may contain incomplete or
-                    unpolished sections.
+                    <T
+                      en="This content is in progress and may contain incomplete or unpolished sections."
+                      km="ខ្លឹមសារនេះកំពុងសរសេរ ហើយអាចមានផ្នែកដែលមិនទាន់រួចរាល់។"
+                    />
                   </p>
                 </div>
               </div>
@@ -144,7 +147,9 @@ export default async function Post({ params }: { params: { slug: string } }) {
                 {/* Views */}
                 <div className="flex items-center gap-1.5">
                   <EyeIcon className="h-4 w-4" />
-                  <span>{formatViews(initialViewCount)} views</span>
+                  <span>
+                    {formatViews(initialViewCount)} <T en="views" km="ទស្សនា" />
+                  </span>
                 </div>
 
                 <Separator
@@ -155,7 +160,12 @@ export default async function Post({ params }: { params: { slug: string } }) {
                 {/* Published date */}
                 <div className="flex items-center gap-1.5">
                   <CalendarIcon className="h-4 w-4" />
-                  <span>Published {formatDate(publishedAt ?? "")}</span>
+                  <span>
+                    <T
+                      en={`Published ${formatDate(publishedAt ?? "")}`}
+                      km={`ផ្សាយ ${formatDate(publishedAt ?? "", "km-KH")}`}
+                    />
+                  </span>
                 </div>
 
                 {/* Updated date */}
@@ -167,7 +177,12 @@ export default async function Post({ params }: { params: { slug: string } }) {
                     />
                     <div className="flex items-center gap-1.5">
                       <Edit3Icon className="h-4 w-4" />
-                      <span>Updated {formatDate(updatedAt)}</span>
+                      <span>
+                        <T
+                          en={`Updated ${formatDate(updatedAt)}`}
+                          km={`កែប្រែ ${formatDate(updatedAt, "km-KH")}`}
+                        />
+                      </span>
                     </div>
                   </>
                 )}
@@ -193,7 +208,7 @@ export default async function Post({ params }: { params: { slug: string } }) {
                 <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
                   <UsersIcon className="h-4 w-4" />
                   <span>
-                    Co-authored with{" "}
+                    <T en="Co-authored with" km="សហនិពន្ធជាមួយ" />{" "}
                     <span className="font-semibold text-foreground">
                       {coAuthors.join(", ")}
                     </span>
@@ -220,7 +235,9 @@ export default async function Post({ params }: { params: { slug: string } }) {
                   {draft && (
                     <p className="flex items-center gap-2 text-orange-600 dark:text-orange-400">
                       <Edit3Icon className="h-3.5 w-3.5" />
-                      <span className="font-semibold">Draft</span>
+                      <span className="font-semibold">
+                        <T en="Draft" km="សេចក្តីព្រាង" />
+                      </span>
                     </p>
                   )}
 
@@ -231,13 +248,19 @@ export default async function Post({ params }: { params: { slug: string } }) {
                         <div className="flex items-center gap-1.5">
                           <CalendarIcon className="h-3.5 w-3.5" />
                           <span className="font-medium">
-                            Published {formatDate(publishedAt ?? "")}
+                            <T
+                              en={`Published ${formatDate(publishedAt ?? "")}`}
+                              km={`ផ្សាយ ${formatDate(publishedAt ?? "", "km-KH")}`}
+                            />
                           </span>
                         </div>
                         <div className="flex items-center gap-1.5">
                           <Edit3Icon className="h-3.5 w-3.5" />
                           <span className="font-medium">
-                            Updated {formatDate(updatedAt)}
+                            <T
+                              en={`Updated ${formatDate(updatedAt)}`}
+                              km={`កែប្រែ ${formatDate(updatedAt, "km-KH")}`}
+                            />
                           </span>
                         </div>
                       </>
@@ -245,7 +268,10 @@ export default async function Post({ params }: { params: { slug: string } }) {
                       <div className="flex items-center gap-1.5">
                         <CalendarIcon className="h-3.5 w-3.5" />
                         <span className="font-medium">
-                          Published {formatDate(publishedAt ?? "")}
+                          <T
+                            en={`Published ${formatDate(publishedAt ?? "")}`}
+                            km={`ផ្សាយ ${formatDate(publishedAt ?? "", "km-KH")}`}
+                          />
                         </span>
                       </div>
                     )}
@@ -257,7 +283,7 @@ export default async function Post({ params }: { params: { slug: string } }) {
                   href="/blog"
                   position="right"
                   icon={<ArrowLeftIcon className="size-4 rotate-180" />}
-                  text="More posts"
+                  text={<T en="More posts" km="អត្ថបទផ្សេងទៀត" />}
                   className="text-muted-foreground transition-colors hover:text-primary"
                 />
               </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import { useLanguage } from "@/contexts/LanguageContext";
 import { PostSummary } from "@/lib/posts";
 import { ArrowUpDown, Delete } from "lucide-react";
 import { useState } from "react";
@@ -23,6 +24,7 @@ interface Props {
 type SortOption = "newest" | "oldest" | "title" | "views";
 
 export default function PostsWithSearch({ posts }: Props) {
+  const { t } = useLanguage();
   const [query, setQuery] = useState("");
   const [showDrafts, setShowDrafts] = useState(false);
   const [sortBy, setSortBy] = useState<SortOption>("newest");
@@ -71,7 +73,7 @@ export default function PostsWithSearch({ posts }: Props) {
         <div className="flex items-center gap-3">
           <Input
             type="text"
-            placeholder="Search something..."
+            placeholder={t("Search something...", "ស្វែងរក...")}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             className="flex-1"
@@ -82,7 +84,7 @@ export default function PostsWithSearch({ posts }: Props) {
             onClick={resetFilter}
             disabled={query.length === 0}
           >
-            Clear
+            {t("Clear", "សម្អាត")}
             <Delete className="ml-2 size-4" />
           </Button>
         </div>
@@ -103,14 +105,16 @@ export default function PostsWithSearch({ posts }: Props) {
                 draftCount === 0 ? "text-muted-foreground" : "cursor-pointer"
               }`}
             >
-              Show drafts ({draftCount})
+              {t("Show drafts", "បង្ហាញសេចក្តីព្រាង")} ({draftCount})
             </Label>
           </div>
 
           {/* Sort control */}
           <div className="flex items-center space-x-2">
             <ArrowUpDown className="h-4 w-4 text-muted-foreground" />
-            <Label className="text-sm text-muted-foreground">Sort:</Label>
+            <Label className="text-sm text-muted-foreground">
+              {t("Sort:", "តម្រៀប៖")}
+            </Label>
             <Select
               value={sortBy}
               onValueChange={(value: SortOption) => setSortBy(value)}
@@ -119,10 +123,16 @@ export default function PostsWithSearch({ posts }: Props) {
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="newest">Newest</SelectItem>
-                <SelectItem value="oldest">Oldest</SelectItem>
-                <SelectItem value="title">A-Z</SelectItem>
-                <SelectItem value="views">Most views</SelectItem>
+                <SelectItem value="newest">
+                  {t("Newest", "ថ្មីបំផុត")}
+                </SelectItem>
+                <SelectItem value="oldest">
+                  {t("Oldest", "ចាស់បំផុត")}
+                </SelectItem>
+                <SelectItem value="title">{t("A-Z", "តាមចំណងជើង")}</SelectItem>
+                <SelectItem value="views">
+                  {t("Most views", "មើលច្រើនបំផុត")}
+                </SelectItem>
               </SelectContent>
             </Select>
           </div>

@@ -9,7 +9,8 @@ const STORAGE_KEY = "language";
 const LanguageContext = createContext<{
   language: Language;
   setLanguage: (language: Language) => void;
-}>({ language: "en", setLanguage: () => {} });
+  t: (en: string, km: string) => string;
+}>({ language: "en", setLanguage: () => {}, t: (en) => en });
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [language, setLanguageState] = useState<Language>("en");
@@ -23,6 +24,13 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
+  // Screen readers and the Khmer fonts both key off <html lang>
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
+  const t = (en: string, km: string) => (language === "km" ? km : en);
+
   const setLanguage = (next: Language) => {
     setLanguageState(next);
     try {
@@ -33,7 +41,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   };
 
   return (
-    <LanguageContext.Provider value={{ language, setLanguage }}>
+    <LanguageContext.Provider value={{ language, setLanguage, t }}>
       {children}
     </LanguageContext.Provider>
   );

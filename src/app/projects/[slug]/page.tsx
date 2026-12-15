@@ -1,14 +1,9 @@
-import Icon from "@/components/Icon";
-import ImageWithSkeleton from "@/components/ImageWithSkeleton";
-import LinkWithIcon from "@/components/LinkWithIcon";
-import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
+import CloseProject from "@/components/project/CloseProject";
+import ProjectGallery from "@/components/project/ProjectGallery";
+import ProjectStage from "@/components/project/ProjectStage";
 import data from "@/data/projects.json";
-import { projectSchema } from "@/lib/schemas";
-import { cn } from "@/lib/utils";
-import { ArrowLeftIcon } from "lucide-react";
+import { projectSchema, type ProjectColor } from "@/lib/schemas";
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 const { projects } = projectSchema.parse(data);
@@ -23,97 +18,52 @@ export function generateStaticParams() {
   return projects.map(({ slug }) => ({ slug }));
 }
 
-function getProject(slug: string) {
-  return projects.find((project) => project.slug === slug);
-}
-
 export function generateMetadata({ params }: Props): Metadata {
-  const project = getProject(params.slug);
+  const project = projects.find(({ slug }) => slug === params.slug);
 
   return project
     ? { title: project.name, description: project.description }
     : {};
 }
 
+// Repaints the whole site, header and footer included, in the project's colour
+// for as long as its page is open. Same in light and dark mode.
+function pageColors({ background: [h, s, l] }: ProjectColor) {
+  const raised = `${h} ${s}% ${l + 7}%`;
+
+  return `body {
+    --background: ${h} ${s}% ${l}%;
+    --foreground: 0 0% 100%;
+    --muted: ${raised};
+    --secondary: ${raised};
+    --accent: ${raised};
+    --secondary-foreground: 0 0% 100%;
+    --accent-foreground: 0 0% 100%;
+    --muted-foreground: ${h} 60% 91%;
+    --border: ${h} ${s}% ${l + 18}%;
+    --ring: 0 0% 100%;
+  }`;
+}
+
 export default function ProjectDetailPage({ params }: Props) {
-  const project = getProject(params.slug);
+  const index = projects.findIndex(({ slug }) => slug === params.slug);
+  const project = projects[index];
   if (!project) notFound();
 
-  const { name, description, tags, links, screens = [] } = project;
-  // Phone screenshots sit side by side; desktop screenshots take the full width
-  const isPortrait = screens.every((screen) => screen.height > screen.width);
+  const next =
+    projects.length > 1 ? projects[(index + 1) % projects.length] : undefined;
+  const screens = project.screens ?? [];
+  // Phone screenshots go on a phone; wide ones get the sideways gallery
+  const isPortrait =
+    screens.length > 0 && screens.every(({ width, height }) => height > width);
+  const Layout = isPortrait ? ProjectStage : ProjectGallery;
 
   return (
-    <article className="mt-8 flex flex-col gap-10 pb-16">
-      <header className="flex flex-col items-start gap-4">
-        <LinkWithIcon
-          href="/projects"
-          position="left"
-          icon={<ArrowLeftIcon className="size-5" />}
-          text="all projects"
-        />
-        <h1 className="title">{name}</h1>
-        <p className="text-pretty text-muted-foreground">{description}</p>
-        <div className="flex flex-wrap gap-1">
-          {tags.toSorted().map((tag) => (
-            <Badge key={tag} variant="secondary">
-              {tag}
-            </Badge>
-          ))}
-        </div>
-        {links.length > 0 && (
-          <div className="flex flex-wrap gap-2">
-            {links.map((link) => (
-              <Button key={link.href} variant="outline" size="sm" asChild>
-                <Link href={link.href} target="_blank">
-                  <Icon name={link.icon} className="mr-2 size-4" />
-                  {link.name}
-                </Link>
-              </Button>
-            ))}
-          </div>
-        )}
-      </header>
-
-      {screens.length > 0 && (
-        <section className="flex flex-col gap-6">
-          <h2 className="title text-2xl sm:text-3xl">explore</h2>
-          <div
-            className={cn(
-              "grid gap-10",
-              isPortrait && "grid-cols-1 gap-x-6 sm:grid-cols-2",
-            )}
-          >
-            {screens.map((screen) => (
-              <figure
-                key={screen.image}
-                className={cn(
-                  "flex flex-col gap-3",
-                  isPortrait && "mx-auto w-full max-w-72",
-                )}
-              >
-                <ImageWithSkeleton
-                  src={screen.image}
-                  alt={`${name}: ${screen.title}`}
-                  width={screen.width}
-                  height={screen.height}
-                  sizes={
-                    isPortrait ? "288px" : "(max-width: 768px) 100vw, 704px"
-                  }
-                  containerClassName="rounded-lg border"
-                  className="h-auto w-full"
-                />
-                <figcaption>
-                  <h3 className="font-semibold">{screen.title}</h3>
-                  <p className="text-sm text-muted-foreground">
-                    {screen.description}
-                  </p>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
-      )}
+    // Clipped because the entrance animations start outside the screen
+    <article data-project-page={project.slug} className="overflow-x-clip">
+      <style dangerouslySetInnerHTML={{ __html: pageColors(project.color) }} />
+      <CloseProject project={project} />
+      <Layout project={project} next={next} />
     </article>
   );
 }

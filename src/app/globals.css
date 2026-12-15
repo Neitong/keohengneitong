@@ -143,3 +143,225 @@
     @apply border-separate border-spacing-0 overflow-hidden rounded-lg border;
   }
 }
+
+/* Khmer text. The web fonts are named only when Khmer is on, so English
+   visitors never download them. */
+body {
+  --font-khmer: "Khmer UI", "Khmer Sangam MN", sans-serif;
+  --font-khmer-title: var(--font-khmer);
+}
+html[lang="km"] body {
+  --font-khmer: var(--font-kantumruy), sans-serif;
+  --font-khmer-title: var(--font-moul), serif;
+}
+/* Khmer stacks vowels above and below the line, and spacing breaks it apart */
+html[lang="km"] .title {
+  font-size: 1.75rem;
+  line-height: 1.8;
+  letter-spacing: normal;
+}
+html[lang="km"] h2.title {
+  font-size: 1.375rem;
+}
+
+/* Loading screen: shown while <html> has data-loading (see LoadingScreen.tsx).
+   Keyframes rather than transitions, because next-themes briefly disables
+   transitions when it mounts. */
+html:not([data-loading]) .loader {
+  display: none;
+}
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+html[data-loading="out"] .loader {
+  pointer-events: none;
+}
+.loader-name {
+  position: relative;
+  width: min(86vw, 1100px);
+  aspect-ratio: 1149 / 318;
+}
+.loader-photos {
+  position: absolute;
+  /* Tucked in a little so no edge shows around the letters */
+  inset: 1px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  overflow: hidden;
+  background: hsl(var(--border));
+}
+.loader-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translateY(101%);
+}
+.loader-sheet {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: hsl(var(--background));
+}
+/* Zoom towards the middle of the "i" stem */
+.loader-photos {
+  transform-origin: 38.3% 54.4%;
+}
+.loader-sheet path {
+  transform-origin: 440px 173px;
+}
+.loader-steps {
+  position: absolute;
+  inset-inline: max(7vw, calc(50vw - 550px));
+  bottom: max(2.5rem, env(safe-area-inset-bottom));
+  display: flex;
+  gap: clamp(0.75rem, 3vw, 2rem);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8125rem;
+}
+.loader-bar {
+  height: 100%;
+  background: hsl(var(--foreground));
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.loader-ready {
+  opacity: 0;
+}
+html[data-ready-photo-1] .loader-photo-1,
+html[data-ready-photo-2] .loader-photo-2,
+html[data-ready-photo-3] .loader-photo-3,
+html[data-ready-photo-4] .loader-photo-4 {
+  animation: loader-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+html[data-ready-fonts] .loader-bar-fonts,
+html[data-ready-photo-1] .loader-bar-photo-1,
+html[data-ready-photo-2] .loader-bar-photo-2,
+html[data-ready-photo-3] .loader-bar-photo-3,
+html[data-ready-photo-4] .loader-bar-photo-4,
+html[data-ready-page] .loader-bar-page {
+  animation: loader-fill 0.3s ease-out both;
+}
+html[data-ready-fonts] .loader-ready-fonts,
+html[data-ready-photo-4] .loader-ready-photo-4,
+html[data-ready-page] .loader-ready-page {
+  opacity: 1;
+}
+html[data-loading="out"] .loader-sheet {
+  animation: loader-fade 0.25s linear 0.65s both;
+}
+html[data-loading="out"] .loader-sheet path {
+  animation: loader-zoom 0.9s cubic-bezier(0.7, 0, 0.6, 1) both;
+}
+html[data-loading="out"] .loader-photos {
+  animation:
+    loader-zoom 0.9s cubic-bezier(0.7, 0, 0.6, 1) both,
+    loader-fade 0.35s linear 0.1s both;
+}
+html[data-loading="out"] .loader-steps {
+  animation: loader-fade 0.15s linear both;
+}
+@keyframes loader-rise {
+  from {
+    transform: translateY(101%);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes loader-fill {
+  to {
+    transform: none;
+  }
+}
+@keyframes loader-zoom {
+  to {
+    transform: scale(60);
+  }
+}
+@keyframes loader-fade {
+  to {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loader .loader-photo,
+  .loader .loader-bar,
+  html[data-loading="out"] .loader-sheet path {
+    animation-name: none !important;
+  }
+  html[data-ready-photo-1] .loader-photo-1,
+  html[data-ready-photo-2] .loader-photo-2,
+  html[data-ready-photo-3] .loader-photo-3,
+  html[data-ready-photo-4] .loader-photo-4,
+  html[data-ready-fonts] .loader-bar-fonts,
+  html[data-ready-photo-1] .loader-bar-photo-1,
+  html[data-ready-photo-2] .loader-bar-photo-2,
+  html[data-ready-photo-3] .loader-bar-photo-3,
+  html[data-ready-photo-4] .loader-bar-photo-4,
+  html[data-ready-page] .loader-bar-page {
+    transform: none;
+  }
+  html[data-loading="out"] .loader-photos,
+  html[data-loading="out"] .loader-sheet {
+    animation: loader-fade 0.3s linear both;
+  }
+}
+@media print {
+  .loader {
+    display: none;
+  }
+}
+
+/* Project pages. Entrances wait until the loading screen starts to leave. */
+.project-letter,
+.project-in,
+.project-rise {
+  animation: project-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: var(--delay, 0ms);
+}
+.project-letter {
+  display: inline-block;
+  animation-name: project-letter;
+}
+.project-rise {
+  animation-name: project-rise;
+  animation-duration: 1s;
+}
+html[data-loading="in"] :is(.project-letter, .project-in, .project-rise) {
+  animation-play-state: paused;
+}
+@keyframes project-in {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+@keyframes project-letter {
+  from {
+    opacity: 0;
+    transform: translateY(110%) rotate(12deg);
+  }
+}
+@keyframes project-rise {
+  from {
+    transform: translateY(100vh) rotate(14deg);
+  }
+}
+html[lang="km"] .project-heading {
+  font-size: 1.375rem;
+  line-height: 1.8;
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-letter,
+  .project-in,
+  .project-rise {
+    animation: none;
+  }
+}

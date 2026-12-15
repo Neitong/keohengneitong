@@ -2,7 +2,7 @@
 
 import { Resend } from "resend";
 import { z } from "zod";
-import { ContactFormSchema } from "./contact-schema";
+import { CONTACT_EMAIL, ContactFormSchema } from "./contact-schema";
 
 function getResendClient() {
   const apiKey = process.env.RESEND_API_KEY;
@@ -27,11 +27,7 @@ export async function sendEmail(data: ContactFormInputs) {
     const resend = getResendClient();
     const from = process.env.RESEND_FROM ?? "onboarding@resend.dev";
     const isTestSender = from.trim().toLowerCase() === "onboarding@resend.dev";
-    const to =
-      process.env.RESEND_TO ??
-      (isTestSender
-        ? "hengneitong.keo@student.cadt.edu.kh"
-        : "keohengneitong@gmail.com");
+    const to = process.env.RESEND_TO ?? CONTACT_EMAIL;
 
     if (!resend) {
       console.error("RESEND_API_KEY is missing. Unable to send contact email.");
@@ -57,7 +53,8 @@ export async function sendEmail(data: ContactFormInputs) {
 
     return { success: true };
   } catch (error) {
-    const message = error instanceof Error ? error.message : "Failed to send email.";
+    const message =
+      error instanceof Error ? error.message : "Failed to send email.";
     console.error(message);
     return { error: message };
   }

@@ -6,6 +6,7 @@ import { animate, motion, useMotionValue, useTransform } from "framer-motion";
 import { RefreshCw } from "lucide-react";
 import { Dispatch, SetStateAction, useState } from "react";
 import ImageWithSkeleton from "./ImageWithSkeleton";
+import T from "./T";
 
 interface SwipeCardsProps {
   className?: string;
@@ -29,7 +30,7 @@ const SwipeCards = ({ className }: SwipeCardsProps) => {
         <div style={{ gridRow: 1, gridColumn: 1 }} className="z-20">
           <Button onClick={resetCards} variant={"outline"}>
             <RefreshCw className="size-4" />
-            Again
+            <T en="Again" km="ម្តងទៀត" />
           </Button>
         </div>
       )}
@@ -117,11 +118,10 @@ const Card = ({
       {isFront ? (
         <ImageWithSkeleton
           src={url}
-          alt="Photo of Ted"
+          alt="Photo of Neitong"
           width={175}
           height={233}
-          sizes="175px"
-          quality={75}
+          unoptimized
           draggable={false}
           containerClassName="h-full w-full pointer-events-none"
           className="h-full w-full select-none object-cover"
@@ -134,8 +134,7 @@ const Card = ({
           alt=""
           width={175}
           height={233}
-          sizes="175px"
-          quality={70}
+          unoptimized
           draggable={false}
           containerClassName="h-full w-full pointer-events-none"
           className="h-full w-full select-none object-cover"
@@ -154,21 +153,22 @@ type Card = {
   url: string;
 };
 
+// Already sized for this card (420px wide), so the image optimizer is skipped
 const cardData: Card[] = [
   {
     id: 1,
-    url: "/new-img/tong1.png",
+    url: "/new-img/cards/tong1.webp",
   },
   {
     id: 2,
-    url: "/new-img/tong4.png",
+    url: "/new-img/cards/tong4.webp",
   },
   {
     id: 3,
-    url: "/new-img/tong3.png",
+    url: "/new-img/cards/tong3.webp",
   },
   {
     id: 4,
-    url: "/new-img/tong2.png",
+    url: "/new-img/cards/tong2.webp",
   },
 ];

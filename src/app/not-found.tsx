@@ -1,5 +1,6 @@
 import { ArrowLeftIcon } from "@radix-ui/react-icons";
 import LinkWithIcon from "../components/LinkWithIcon";
+import T from "../components/T";
 
 export default function NotFound() {
   return (
@@ -11,17 +12,31 @@ export default function NotFound() {
             <div className="sm:ml-6">
               <div className="sm:border-l sm:border-gray-200 sm:pl-6">
                 <h1 className="title sm:text-5xl">
-                  cannot find <i>leh</i>...
+                  <T
+                    en={
+                      <>
+                        cannot find <i>leh</i>...
+                      </>
+                    }
+                    km="រកមិនឃើញទេ..."
+                  />
                 </h1>
                 <p className="mt-1 text-base text-muted-foreground">
-                  Maybe I renamed or deleted the page <i>liao</i>. Try again{" "}
-                  <i>lor</i>.
+                  <T
+                    en={
+                      <>
+                        Maybe I renamed or deleted the page <i>liao</i>. Try
+                        again <i>lor</i>.
+                      </>
+                    }
+                    km="ប្រហែលខ្ញុំបានប្តូរឈ្មោះ ឬលុបទំព័រនេះហើយ។ សូមសាកម្តងទៀត។"
+                  />
                 </p>
               </div>
               <div className="mt-10 flex space-x-3 sm:border-l sm:border-transparent sm:pl-6">
                 <LinkWithIcon
                   href="/"
-                  text="back to home"
+                  text={<T en="back to home" km="ត្រឡប់ទៅទំព័រដើម" />}
                   icon={<ArrowLeftIcon className="size-5" />}
                   position="left"
                 />

@@ -18,7 +18,7 @@ interface NavLinksProps {
 
 export default function NavLinks({ links }: NavLinksProps) {
   const pathname = usePathname();
-  const { language } = useLanguage();
+  const { language, t } = useLanguage();
 
   return (
     <ul className="flex flex-wrap items-center justify-center gap-0.5">
@@ -32,7 +32,7 @@ export default function NavLinks({ links }: NavLinksProps) {
           <li key={href}>
             <Link
               href={href}
-              title={title}
+              title={t(title, khmerLabels[href] ?? title)}
               lang={khmerLabel ? "km" : undefined}
               aria-current={
                 isCurrentPage ? "page" : isActive ? "location" : undefined
