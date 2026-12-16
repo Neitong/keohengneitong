@@ -140,12 +140,16 @@
           "start": "May 2025",
           "end": "Jul 2025",
           "description": [
-            "Facilitated incoming CADT sophomores on Algorithms, JavaScript, Web Design and Database Design.",
-            "Developed the KOMPLEX project with teammates, building the application and competing against other projects to achieve 2nd place in the competition."
+            "Worked on the problem design team, creating competitive programming challenges.",
+            "Designed approximately 20 problems across easy, medium and hard difficulty levels.",
+            "Wrote and validated reference solutions in C to ensure correct problem outputs.",
+            "Defined input and output specifications and test cases used by the competition judging platform."
           ],
           "descriptionKm": [
-            "ជួយបង្រៀននិស្សិត CADT ដែលត្រៀមឡើងឆ្នាំទី ២ លើមុខវិជ្ជា Algorithm, JavaScript, Web Design និង Database Design។",
-            "អភិវឌ្ឍគម្រោង KOMPLEX ជាមួយមិត្តរួមក្រុម ដោយបង្កើតកម្មវិធី និងប្រកួតជាមួយគម្រោងផ្សេងទៀត រហូតទទួលបានចំណាត់ថ្នាក់លេខ ២ ក្នុងការប្រកួត។"
+            "ធ្វើការក្នុងក្រុមរចនាលំហាត់ បង្កើតលំហាត់សម្រាប់ការប្រកួតសរសេរកម្មវិធី។",
+            "រចនាលំហាត់ប្រហែល ២០ ក្នុងកម្រិតងាយ មធ្យម និងពិបាក។",
+            "សរសេរ និងផ្ទៀងផ្ទាត់ដំណោះស្រាយគំរូជាភាសា C ដើម្បីធានាថាលទ្ធផលត្រឹមត្រូវ។",
+            "កំណត់ទម្រង់ input និង output ព្រមទាំង test case ដែលប្រើដោយប្រព័ន្ធដាក់ពិន្ទុនៃការប្រកួត។"
           ]
         }
       ]
