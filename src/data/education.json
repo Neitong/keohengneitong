@@ -13,31 +13,27 @@
           "titleKm": "បរិញ្ញាបត្រវិទ្យាសាស្ត្រកុំព្យូទ័រ ឯកទេសវិស្វកម្មកម្មវិធី",
           "start": "Feb 2024",
           "description": [
-            "Currently a third-year Computer Science student, working towards graduation.",
+            "Currently a fourth-year Computer Science student, working towards graduation.",
             "Completed first year with a strong foundation in programming, linear algebra, and statistics.",
             "In second year, worked on several academic projects including a hotel website clone, a site visit frontend clone, and the Melodia application for backend development.",
             "Gained practical experience in web design, frontend, and backend development through coursework and projects.",
-            "Currently focusing on mobile application development in third year."
+            "Focused on mobile application development in third year.",
+            "Completed team projects in Quantum Computing, Web Information Retrieval and Machine Learning."
           ],
           "descriptionKm": [
-            "បច្ចុប្បន្នជានិស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រឆ្នាំទី៣ កំពុងឆ្ពោះទៅរកការបញ្ចប់ការសិក្សា។",
+            "បច្ចុប្បន្នជានិស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រឆ្នាំទី៤ កំពុងឆ្ពោះទៅរកការបញ្ចប់ការសិក្សា។",
             "បញ្ចប់ឆ្នាំទី១ ដោយមានមូលដ្ឋានរឹងមាំលើការសរសេរកម្មវិធី ពិជគណិតលីនេអ៊ែរ និងស្ថិតិ។",
             "នៅឆ្នាំទី២ បានធ្វើគម្រោងសិក្សាជាច្រើន រួមមានការចម្លងគេហទំព័រសណ្ឋាគារ ការចម្លងផ្នែក frontend នៃគេហទំព័រទស្សនកិច្ច និងកម្មវិធី Melodia សម្រាប់ការអភិវឌ្ឍ backend។",
             "ទទួលបានបទពិសោធន៍ជាក់ស្តែងលើការរចនាគេហទំព័រ ការអភិវឌ្ឍ frontend និង backend តាមរយៈមេរៀន និងគម្រោង។",
-            "បច្ចុប្បន្នផ្តោតលើការអភិវឌ្ឍកម្មវិធីទូរសព្ទដៃ នៅឆ្នាំទី៣។"
+            "នៅឆ្នាំទី៣ បានផ្តោតលើការអភិវឌ្ឍកម្មវិធីទូរសព្ទដៃ។",
+            "បានបញ្ចប់គម្រោងជាក្រុមលើ Quantum Computing, Web Information Retrieval និង Machine Learning។"
           ],
           "links": [
             {
-              "name": "Final Year Project",
-              "nameKm": "គម្រោងបញ្ចប់ឆ្នាំសិក្សា",
-              "href": "https://games.digipen.edu/games/rapid-ride-fight",
-              "icon": "globe"
-            },
-            {
               "name": "2nd Year Project",
               "nameKm": "គម្រោងឆ្នាំទី២",
-              "href": "https://games.digipen.edu/games/glowing-under",
-              "icon": "globe"
+              "href": "/projects/melodia",
+              "icon": "layers"
             }
           ]
         }
