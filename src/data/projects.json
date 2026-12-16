@@ -146,6 +146,84 @@
       ]
     },
     {
+      "slug": "ayla-learning-platform",
+      "name": "AYLA Learning Platform",
+      "title": "Learning Platform",
+      "subtitle": "AYLA",
+      "description": "An online learning platform for Australia Young Leaders Academy, built with a team during my internship. Learners follow courses and earn certificates, educators build the courses, and admins run the platform. I worked on the frontend. The screens show sample data.",
+      "descriptionKm": "វេទិការៀនអនឡាញសម្រាប់ Australia Young Leaders Academy ដែលខ្ញុំបានបង្កើតជាមួយក្រុម ក្នុងពេលកម្មសិក្សា។ អ្នកសិក្សារៀនវគ្គសិក្សា និងទទួលវិញ្ញាបនបត្រ គ្រូបង្រៀនបង្កើតវគ្គសិក្សា ហើយអ្នកគ្រប់គ្រងមើលការខុសត្រូវវេទិកា។ ខ្ញុំធ្វើផ្នែក frontend។ ទិន្នន័យក្នុងរូបភាពគ្រាន់តែជាគំរូ។",
+      "image": "/new-img/ayla/cover.webp",
+      "color": {
+        "background": [236, 58, 30],
+        "accent": [41, 100, 65]
+      },
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "NestJS",
+        "PostgreSQL"
+      ],
+      "links": [],
+      "screens": [
+        {
+          "title": "Landing page",
+          "titleKm": "ទំព័រដើម",
+          "description": "The public home page, with courses, programs and search.",
+          "descriptionKm": "ទំព័រដើមសាធារណៈ មានវគ្គសិក្សា កម្មវិធី និងការស្វែងរក។",
+          "image": "/new-img/ayla/home.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Learner dashboard",
+          "titleKm": "ផ្ទាំងអ្នកសិក្សា",
+          "description": "Learners pick up their lesson, see today's plan and follow their learning activity.",
+          "descriptionKm": "អ្នកសិក្សាបន្តមេរៀន មើលផែនការថ្ងៃនេះ និងតាមដានសកម្មភាពសិក្សា។",
+          "image": "/new-img/ayla/dashboard.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "My Learning",
+          "titleKm": "ការសិក្សារបស់ខ្ញុំ",
+          "description": "Every enrolled course with its progress, filtered by status.",
+          "descriptionKm": "វគ្គសិក្សាទាំងអស់ដែលបានចុះឈ្មោះ ជាមួយវឌ្ឍនភាព និងអាចចម្រាញ់តាមស្ថានភាព។",
+          "image": "/new-img/ayla/my-learning.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Certificates",
+          "titleKm": "វិញ្ញាបនបត្រ",
+          "description": "Finished courses, each with a certificate to view and verify.",
+          "descriptionKm": "វគ្គសិក្សាដែលបានបញ្ចប់ មានវិញ្ញាបនបត្រសម្រាប់មើល និងផ្ទៀងផ្ទាត់។",
+          "image": "/new-img/ayla/certificates.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Course builder",
+          "titleKm": "ការបង្កើតវគ្គសិក្សា",
+          "description": "Educators create a course in three steps, with a live preview beside the form.",
+          "descriptionKm": "គ្រូបង្រៀនបង្កើតវគ្គសិក្សាជាបីជំហាន ដោយមើលលទ្ធផលផ្ទាល់នៅក្បែរទម្រង់។",
+          "image": "/new-img/ayla/course-builder.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Certification Center",
+          "titleKm": "មជ្ឈមណ្ឌលវិញ្ញាបនបត្រ",
+          "description": "Admins manage certificate templates and see what has been issued.",
+          "descriptionKm": "អ្នកគ្រប់គ្រងរៀបចំគំរូវិញ្ញាបនបត្រ និងមើលវិញ្ញាបនបត្រដែលបានចេញ។",
+          "image": "/new-img/ayla/certification-center.webp",
+          "width": 2000,
+          "height": 1250
+        }
+      ]
+    },
+    {
       "slug": "melodia",
       "name": "Melodia",
       "description": "A Spotify-style music app with full playback, playlists and a responsive player. Built end-to-end: the music keeps playing as you move between pages, you can create and manage playlists, and a mini-player follows you around the app.",

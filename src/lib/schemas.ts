@@ -10,6 +10,11 @@ const iconLink = z.object({
 });
 export type IconLink = z.infer<typeof iconLink>;
 
+// Can also point to a page on this site, such as /projects
+const pageLink = iconLink.extend({
+  href: z.union([z.string().url(), z.string().startsWith("/")]),
+});
+
 const projectScreen = z.object({
   title: z.string(),
   titleKm: z.string().optional(),
@@ -54,7 +59,7 @@ const experiencePosition = z.object({
   end: z.string().optional(),
   description: z.array(z.string()).optional(),
   descriptionKm: z.array(z.string()).optional(),
-  links: z.array(iconLink).optional(),
+  links: z.array(pageLink).optional(),
 });
 export type ExperiencePosition = z.infer<typeof experiencePosition>;
 
@@ -97,7 +102,4 @@ export const educationSchema = z
   });
 export const socialSchema = z.object({ socials: z.array(iconLink) });
 
-// The /links page also points to pages on this site, such as /projects
-export const linksSchema = z.object({
-  links: z.array(iconLink.extend({ href: z.string() })),
-});
+export const linksSchema = z.object({ links: z.array(pageLink) });

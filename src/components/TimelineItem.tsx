@@ -96,8 +96,10 @@ export default function TimelineItem({ experience }: Props) {
                     <Link
                       href={link.href}
                       key={link.href}
-                      target="_blank"
-                      rel="noreferrer"
+                      {...(!link.href.startsWith("/") && {
+                        target: "_blank",
+                        rel: "noreferrer",
+                      })}
                     >
                       <Badge title={link.name} className="flex gap-2">
                         <Icon
