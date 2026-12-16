@@ -226,14 +226,14 @@
     {
       "slug": "melodia",
       "name": "Melodia",
-      "description": "A Spotify-style music app with full playback, playlists and a responsive player. Built end-to-end: the music keeps playing as you move between pages, you can create and manage playlists, and a mini-player follows you around the app.",
-      "descriptionKm": "កម្មវិធីស្តាប់តន្ត្រីបែប Spotify ដែលមានការចាក់ចម្រៀងពេញលេញ បញ្ជីចម្រៀង និងផ្ទាំងចាក់ដែលសមស្របគ្រប់ទំហំអេក្រង់។ បង្កើតពីដើមដល់ចប់៖ ចម្រៀងនៅតែបន្តចាក់ពេលប្តូរទំព័រ អាចបង្កើត និងគ្រប់គ្រងបញ្ជីចម្រៀង ហើយផ្ទាំងចាក់តូចតាមអ្នកគ្រប់ទំព័រ។",
-      "image": "/new-img/melodia/home.webp",
+      "description": "A Spotify-style music app, built by a team of two. Listeners play songs and albums, line up a queue and create playlists, and the music keeps playing as they move between pages. A separate admin panel adds songs and albums through an Express and MongoDB API. The screens show sample data.",
+      "descriptionKm": "កម្មវិធីស្តាប់តន្ត្រីបែប Spotify បង្កើតដោយក្រុម ២ នាក់។ អ្នកស្តាប់អាចចាក់ចម្រៀង និងអាល់ប៊ុម រៀបជួរចម្រៀង និងបង្កើតបញ្ជីចម្រៀង ហើយចម្រៀងនៅតែបន្តចាក់ពេលប្តូរទំព័រ។ ផ្ទាំងគ្រប់គ្រងដាច់ដោយឡែកប្រើសម្រាប់បន្ថែមចម្រៀង និងអាល់ប៊ុម តាមរយៈ API ដែលប្រើ Express និង MongoDB។ ទិន្នន័យក្នុងរូបភាពគ្រាន់តែជាគំរូ។",
+      "image": "/new-img/melodia/cover.webp",
       "color": {
         "background": [145, 63, 15],
         "accent": [141, 73, 52]
       },
-      "tags": ["MongoDB", "Express.js", "React", "Node.js"],
+      "tags": ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
       "links": [
         {
           "name": "Source",
@@ -248,9 +248,54 @@
           "titleKm": "ទំព័រដើម",
           "description": "Featured charts and today's biggest hits, with your library on the left and the player always at the bottom.",
           "descriptionKm": "តារាងចម្រៀងពេញនិយម និងចម្រៀងល្បីប្រចាំថ្ងៃ មានបណ្ណាល័យនៅខាងឆ្វេង និងផ្ទាំងចាក់នៅខាងក្រោមជានិច្ច។",
-          "image": "/new-img/melodia/home.webp",
-          "width": 1771,
-          "height": 887
+          "image": "/new-img/melodia/home-page.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Album",
+          "titleKm": "អាល់ប៊ុម",
+          "description": "Each album has its own colour and track list.",
+          "descriptionKm": "អាល់ប៊ុមនីមួយៗមានពណ៌ និងបញ្ជីចម្រៀងផ្ទាល់ខ្លួន។",
+          "image": "/new-img/melodia/album.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Queue",
+          "titleKm": "ជួរចម្រៀង",
+          "description": "See what is playing, choose what comes next, or clear the list.",
+          "descriptionKm": "មើលចម្រៀងដែលកំពុងចាក់ ជ្រើសរើសចម្រៀងបន្ទាប់ ឬសម្អាតបញ្ជី។",
+          "image": "/new-img/melodia/queue.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Create a playlist",
+          "titleKm": "បង្កើតបញ្ជីចម្រៀង",
+          "description": "Name a playlist, describe it and give it a cover.",
+          "descriptionKm": "ដាក់ឈ្មោះបញ្ជីចម្រៀង សរសេរការពិពណ៌នា និងបន្ថែមរូបគម្រប។",
+          "image": "/new-img/melodia/create-playlist.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Admin: songs",
+          "titleKm": "អ្នកគ្រប់គ្រង៖ ចម្រៀង",
+          "description": "Every song with its album and duration, ready to manage.",
+          "descriptionKm": "ចម្រៀងទាំងអស់ ជាមួយអាល់ប៊ុម និងរយៈពេល សម្រាប់គ្រប់គ្រង។",
+          "image": "/new-img/melodia/admin-songs.webp",
+          "width": 2000,
+          "height": 1250
+        },
+        {
+          "title": "Admin: add a song",
+          "titleKm": "អ្នកគ្រប់គ្រង៖ បន្ថែមចម្រៀង",
+          "description": "Upload the audio and cover, then place the song in an album.",
+          "descriptionKm": "បង្ហោះឯកសារសំឡេង និងរូបគម្រប រួចដាក់ចម្រៀងក្នុងអាល់ប៊ុម។",
+          "image": "/new-img/melodia/admin-add-song.webp",
+          "width": 2000,
+          "height": 1250
         }
       ]
     },
