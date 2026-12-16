@@ -42,7 +42,10 @@ export default function TimelineItem({ experience }: Props) {
               alt={name}
               loading="lazy"
               decoding="async"
-              className="hidden object-contain p-1.5 dark:block"
+              className={cn(
+                "hidden object-contain p-1.5 dark:block",
+                logoFill && "p-0",
+              )}
             />
           )}
           <AvatarFallback>{name[0]}</AvatarFallback>

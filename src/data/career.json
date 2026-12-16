@@ -88,7 +88,6 @@
     {
       "name": "AI4Education",
       "nameKm": "AI4Education",
-      "logo": "/img/career/ai.svg",
       "positions": [
         {
           "title": "Competitor",
@@ -106,7 +105,10 @@
             "រៀន និងអនុវត្តមូលដ្ឋានគ្រឹះ AI ក្រោមការណែនាំពី SNOOPEDU។"
           ]
         }
-      ]
+      ],
+      "logo": "/img/career/cadt.webp",
+      "logoDark": "/img/career/cadt-dark.webp",
+      "logoFill": true
     },
     {
       "name": "Next-Gen Engagement Program",
