@@ -1,4 +1,4 @@
-import dynamicIconImports from "lucide-react/dynamicIconImports";
+import type { IconName } from "../components/Icon";
 import { z } from "zod";
 
 // Fields ending in Km are the Khmer text; English is used when one is missing
@@ -6,7 +6,7 @@ const iconLink = z.object({
   name: z.string(),
   nameKm: z.string().optional(),
   href: z.string().url(),
-  icon: z.custom<keyof typeof dynamicIconImports>(),
+  icon: z.custom<IconName>(),
 });
 export type IconLink = z.infer<typeof iconLink>;
 
@@ -61,8 +61,12 @@ export type ExperiencePosition = z.infer<typeof experiencePosition>;
 const experience = z.object({
   name: z.string(),
   nameKm: z.string().optional(),
-  href: z.string(),
+  href: z.string().optional(),
   logo: z.string(),
+  // For logos that need a dark background in dark mode
+  logoDark: z.string().optional(),
+  // For logos with their own background that should fill the circle
+  logoFill: z.boolean().optional(),
   positions: z.array(experiencePosition).min(1),
 });
 export type Experience = z.infer<typeof experience>;
@@ -92,3 +96,8 @@ export const educationSchema = z
     return { education };
   });
 export const socialSchema = z.object({ socials: z.array(iconLink) });
+
+// The /links page also points to pages on this site, such as /projects
+export const linksSchema = z.object({
+  links: z.array(iconLink.extend({ href: z.string() })),
+});

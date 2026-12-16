@@ -12,6 +12,8 @@ const PHOTOS = [1, 2, 3, 4];
 // attributes on <html>, so hydration is unaffected. Without JavaScript the
 // attribute is never set and the loader stays hidden.
 const LOADER_SCRIPT = `(function () {
+  // Visitors tapping a link in a bio should see the links right away.
+  if (/^\\/links\\/?$/.test(location.pathname)) return;
   var root = document.documentElement;
   var MIN = 900, MAX = 2500, EXIT = 900, GAP = 110;
   var start = performance.now();

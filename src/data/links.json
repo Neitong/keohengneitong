@@ -1,0 +1,43 @@
+{
+  "links": [
+    {
+      "name": "My portfolio",
+      "nameKm": "ផតហ្វូលីយ៉ូរបស់ខ្ញុំ",
+      "href": "/",
+      "icon": "globe"
+    },
+    {
+      "name": "Instagram",
+      "href": "https://www.instagram.com/hengneitong/",
+      "icon": "instagram"
+    },
+    {
+      "name": "TikTok",
+      "href": "https://www.tiktok.com/@keohengneitong",
+      "icon": "tiktok"
+    },
+    {
+      "name": "YouTube",
+      "href": "https://www.youtube.com/@keohengneitong",
+      "icon": "youtube"
+    },
+    {
+      "name": "Facebook",
+      "href": "https://www.facebook.com/profile.php?id=61586954139659",
+      "icon": "facebook"
+    },
+    { "name": "Telegram", "href": "https://t.me/Neitongg", "icon": "telegram" },
+    {
+      "name": "Projects",
+      "nameKm": "គម្រោង",
+      "href": "/projects",
+      "icon": "layers"
+    },
+    {
+      "name": "Resume",
+      "nameKm": "ប្រវត្តិរូប",
+      "href": "/resume.pdf",
+      "icon": "file-text"
+    }
+  ]
+}

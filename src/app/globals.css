@@ -337,6 +337,18 @@ html[data-loading="out"] .loader-steps {
 html[data-loading="in"] :is(.project-letter, .project-in, .project-rise) {
   animation-play-state: paused;
 }
+/* Contact page: clouds passing the paper plane */
+.cloud-drift {
+  animation: cloud-drift linear infinite;
+}
+@keyframes cloud-drift {
+  from {
+    transform: translateX(105%);
+  }
+  to {
+    transform: translateX(-45%);
+  }
+}
 @keyframes project-in {
   from {
     opacity: 0;
@@ -364,4 +376,18 @@ html[lang="km"] .project-heading {
   .project-rise {
     animation: none;
   }
+}
+
+/* Links page for social media bios (src/app/links) */
+body:has([data-links-page]) > header,
+body:has([data-links-page]) > footer {
+  display: none;
+}
+body:has([data-links-page]) > div {
+  max-width: none;
+  padding: 0;
+}
+html:has([data-links-page]),
+body:has([data-links-page]) {
+  background: #0f4c81;
 }

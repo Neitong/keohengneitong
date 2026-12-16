@@ -3,7 +3,7 @@
     {
       "name": "KOMPLEX",
       "href": "https://www.komplex.app",
-      "logo": "/logo/image-removebg-preview.png",
+      "logo": "/img/career/komplex.webp",
       "positions": [
         {
           "title": "Frontend Developer",
@@ -20,6 +20,124 @@
             "បង្កើតផ្ទាំងប្រើប្រាស់ដែលងាយស្រួល និងលើកកម្ពស់បទពិសោធន៍សិក្សា តាមរយៈការរចនាដែលបានគិតគូរយ៉ាងល្អិតល្អន់។",
             "សរសេរខ្លឹមសារមេរៀន និងរចនា UI/UX ដែលងាយយល់ ដើម្បីឱ្យសិស្សរៀនដោយចំណាប់អារម្មណ៍ និងងាយស្រួល។",
             "ចូលរួមរចនាទំព័រដើមនៃកម្មវិធីទូរសព្ទដៃ ដោយប្រើ React Native ផ្តោតលើប្លង់ងាយយល់ និងការប្រើប្រាស់រលូន។"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Australia Young Leaders Academy Co., Ltd.",
+      "nameKm": "Australia Young Leaders Academy Co., Ltd.",
+      "logo": "/img/career/ayla.webp",
+      "logoDark": "/img/career/ayla-dark.webp",
+      "positions": [
+        {
+          "title": "Full-Stack Developer Intern",
+          "titleKm": "អ្នកអភិវឌ្ឍន៍ Full-Stack (កម្មសិក្សា)",
+          "start": "Apr 2026",
+          "end": "Jul 2026",
+          "description": [
+            "Worked with a team to build the frontend of an online learning platform with Next.js, React, TypeScript and Tailwind CSS.",
+            "Developed the landing page and the learner, educator and admin areas, with reusable UI components.",
+            "Connected login and registration to the NestJS API, with session handling and role-based page access.",
+            "Added English and Khmer languages, dark mode and mobile navigation."
+          ],
+          "descriptionKm": [
+            "ធ្វើការជាក្រុម បង្កើតផ្នែក frontend នៃវេទិការៀនអនឡាញ ដោយប្រើ Next.js, React, TypeScript និង Tailwind CSS។",
+            "អភិវឌ្ឍទំព័រដើម និងផ្នែកសម្រាប់អ្នកសិក្សា គ្រូបង្រៀន និងអ្នកគ្រប់គ្រង ដោយប្រើ UI component ដែលអាចប្រើឡើងវិញបាន។",
+            "ភ្ជាប់ការចូលគណនី និងការចុះឈ្មោះទៅ NestJS API រួមទាំងការគ្រប់គ្រង session និងសិទ្ធិចូលទំព័រតាមតួនាទី។",
+            "បន្ថែមភាសាអង់គ្លេស និងខ្មែរ មុខងារងងឹត និងម៉ឺនុយសម្រាប់ទូរស័ព្ទ។"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Innovative Tech Challenge",
+      "nameKm": "Innovative Tech Challenge",
+      "href": "https://sites.google.com/camtech.edu.kh/innovative-tech-challenge-s3/home",
+      "logo": "/img/career/innovative-tech-challenge.webp",
+      "logoFill": true,
+      "positions": [
+        {
+          "title": "Competitor",
+          "titleKm": "បេក្ខជនប្រកួត",
+          "start": "Nov 2025",
+          "end": "Jan 2026",
+          "description": [
+            "KOMPLEX was selected as a Top 10 finalist among many startup teams.",
+            "Developed and pitched an innovative startup solution.",
+            "Refined the business model and product strategy with the team.",
+            "Strengthened teamwork, critical thinking and presentation skills."
+          ],
+          "descriptionKm": [
+            "KOMPLEX ត្រូវបានជ្រើសរើសចូលវគ្គផ្តាច់ព្រ័ត្រ ក្នុងចំណោមក្រុមទាំង ១០ ដែលល្អជាងគេ ពីក្រុម startup ជាច្រើន។",
+            "បង្កើត និងធ្វើបទបង្ហាញដំណោះស្រាយ startup ប្រកបដោយការច្នៃប្រឌិត។",
+            "កែលម្អគំរូអាជីវកម្ម និងយុទ្ធសាស្ត្រផលិតផលជាមួយក្រុម។",
+            "ពង្រឹងការងារជាក្រុម ការគិតស៊ីជម្រៅ និងជំនាញធ្វើបទបង្ហាញ។"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI4Education",
+      "nameKm": "AI4Education",
+      "logo": "/img/career/ai.svg",
+      "positions": [
+        {
+          "title": "Competitor",
+          "titleKm": "បេក្ខជនប្រកួត",
+          "start": "Oct 2025",
+          "end": "Nov 2025",
+          "description": [
+            "Participated in a 1-month AI4Education program and developed an AI-based project.",
+            "Showcased the project in a competitive environment.",
+            "Learned and applied AI fundamentals with mentorship from SNOOPEDU."
+          ],
+          "descriptionKm": [
+            "ចូលរួមកម្មវិធី AI4Education រយៈពេល ១ ខែ និងបង្កើតគម្រោងដែលប្រើ AI។",
+            "បង្ហាញគម្រោងក្នុងការប្រកួតប្រជែង។",
+            "រៀន និងអនុវត្តមូលដ្ឋានគ្រឹះ AI ក្រោមការណែនាំពី SNOOPEDU។"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Next-Gen Engagement Program",
+      "nameKm": "Next-Gen Engagement Program",
+      "logo": "/img/career/next-gen.webp",
+      "positions": [
+        {
+          "title": "Trainer and Competitor",
+          "titleKm": "គ្រូបង្វឹក និងបេក្ខជនប្រកួត",
+          "start": "Aug 2025",
+          "end": "Sep 2025",
+          "description": [
+            "Facilitated incoming CADT sophomores on Algorithms, JavaScript, Web Design and Database Design.",
+            "Developed the KOMPLEX project with teammates, building the application and competing against other projects to achieve 2nd place in the competition."
+          ],
+          "descriptionKm": [
+            "ជួយបង្រៀននិស្សិត CADT ដែលត្រៀមឡើងឆ្នាំទី ២ លើមុខវិជ្ជា Algorithm, JavaScript, Web Design និង Database Design។",
+            "អភិវឌ្ឍគម្រោង KOMPLEX ជាមួយមិត្តរួមក្រុម ដោយបង្កើតកម្មវិធី និងប្រកួតជាមួយគម្រោងផ្សេងទៀត រហូតទទួលបានចំណាត់ថ្នាក់លេខ ២ ក្នុងការប្រកួត។"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CADT Freshmen Coding Competition",
+      "nameKm": "ការប្រកួតសរសេរកូដនិស្សិតឆ្នាំទី ១ CADT",
+      "logo": "/img/career/cfcc.webp",
+      "positions": [
+        {
+          "title": "Organizer and Problem Designer",
+          "titleKm": "អ្នករៀបចំ និងអ្នកបង្កើតលំហាត់",
+          "start": "May 2025",
+          "end": "Jul 2025",
+          "description": [
+            "Facilitated incoming CADT sophomores on Algorithms, JavaScript, Web Design and Database Design.",
+            "Developed the KOMPLEX project with teammates, building the application and competing against other projects to achieve 2nd place in the competition."
+          ],
+          "descriptionKm": [
+            "ជួយបង្រៀននិស្សិត CADT ដែលត្រៀមឡើងឆ្នាំទី ២ លើមុខវិជ្ជា Algorithm, JavaScript, Web Design និង Database Design។",
+            "អភិវឌ្ឍគម្រោង KOMPLEX ជាមួយមិត្តរួមក្រុម ដោយបង្កើតកម្មវិធី និងប្រកួតជាមួយគម្រោងផ្សេងទៀត រហូតទទួលបានចំណាត់ថ្នាក់លេខ ២ ក្នុងការប្រកួត។"
           ]
         }
       ]
