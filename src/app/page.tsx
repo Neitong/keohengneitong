@@ -11,7 +11,7 @@ import Link from "next/link";
 import homeContent from "@/data/home.json";
 
 const NEITONG_BIRTH_YEAR = "2005-04-14";
-const LIMIT = 2; // max show 2
+const LIMIT = 4; // projects shown on the home page
 
 export default function Home() {
   const currentAge =
